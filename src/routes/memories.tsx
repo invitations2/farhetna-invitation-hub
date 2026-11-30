@@ -1,19 +1,25 @@
+import { useState } from "react";
 import type { CSSProperties } from "react";
 import { createFileRoute } from "@tanstack/react-router";
 import capturedCSS from "../styles/pages/memories.css?raw";
 
 export const Route = createFileRoute("/memories")({
-  head: () => ({ meta: [{ title: "ألبوم الذكريات | فرحتنا Memories" }] }),
+  head: () => ({ meta: [{ title: "ألبوم الذكريات | فرحتنا Memories" }, { name: "description", content: "ألبوم ذكريات الفرح: كارت QR على الترابيزات، والضيوف يرفعوا صورهم وفيديوهاتهم وتهانيهم من موبايلهم من غير تطبيق، وكلها توصل للعروسين في ألبوم خاص." }, { property: "og:title", content: "ألبوم ذكريات فرحتنا — كل صور فرحك في مكان واحد" }, { property: "og:description", content: "الضيوف يمسحوا الـQR ويرفعوا صورهم وفيديوهاتهم في ثواني، من غير تطبيق ولا تسجيل." }, { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary_large_image" }] }),
   staticData: { importedDocument: { html: { "dir": "rtl", "lang": "ar" }, body: {  } } },
   component: Index,
 });
+
+const ON_OP = "op on items-center bg-none [background-position:0%_0%] [background-size:auto_auto] [background-repeat:repeat] [background-origin:padding-box] [background-clip:border-box] [background-attachment:scroll] bg-(--paper) border-[1.5px] border-solid border-[#c3a06640] border-(--gold2)! rounded-[16px] [box-shadow:0_10px_22px_-16px_rgba(80,62,30,.7),inset_0_0_0_1px_var(--gold2)] cursor-pointer flex gap-[10px] text-right [color:inherit] [font:inherit]";
+const OFF_OP = "op items-center bg-none [background-position:0%_0%] [background-size:auto_auto] [background-repeat:repeat] [background-origin:padding-box] [background-clip:border-box] [background-attachment:scroll] bg-(--paper) border-[1.5px] border-solid border-[#c3a06640] rounded-[16px] cursor-pointer flex gap-[10px] text-right [color:inherit] [font:inherit]";
+const ON_TAB = "on bg-none [background-position:0%_0%] [background-size:auto_auto] [background-repeat:repeat] [background-origin:padding-box] [background-clip:border-box] [background-attachment:scroll] bg-(--olive) rounded-[30px] text-[#fbf3e3] cursor-pointer text-[14px]! whitespace-nowrap [border:0px] [font:inherit]";
+const OFF_TAB = "bg-none [background-position:0%_0%] [background-size:auto_auto] [background-repeat:repeat] [background-origin:padding-box] [background-clip:border-box] [background-attachment:scroll] bg-[#f4eee3] rounded-[30px] text-(--sage2) cursor-pointer text-[14px]! whitespace-nowrap [border:0px] [font:inherit]";
 
 function Index() {
   return (
     <>
       <style>{capturedCSS}</style>
       <header className="top bg-none [background-position:0%_0%] [background-size:auto_auto] [background-repeat:repeat] [background-origin:padding-box] [background-clip:border-box] [background-attachment:scroll] bg-[#f7f1e8db] sticky top-0 z-20 [backdrop-filter:blur(10px)] [border-bottom:1px_solid_rgba(195,160,102,0.22)]">
-        <div className="in items-center flex h-[60px] justify-between max-w-[1080px]"><a className="bk items-center bg-none [background-position:0%_0%] [background-size:auto_auto] [background-repeat:repeat] [background-origin:padding-box] [background-clip:border-box] [background-attachment:scroll] bg-site-import-muted rounded-[30px] [box-shadow:rgba(169,110,122,0.35)_0px_0px_0px_1px_inset] inline-flex text-[14px] font-bold gap-[4px] no-underline" aria-label="رجوع لفرحتنا" href="/"><span className="text-[16px]">→</span> فرحتنا</a><a className="logo font-[family-name:var(--ruq)] text-[26px] leading-none no-underline" href="/">فرحتنا<small className="text-(--gold2) block font-[family-name:var(--latin)] text-[12px] tracking-[2px]">MEMORIES</small></a><nav className="text-(--sage2) text-[14.5px] gap-[18px]"><a className="no-underline" href="#how">إزاي بيشتغل</a><a className="no-underline" href="#demo">جرّبي بنفسك</a><a className="no-underline" href="#album">ألبومكم</a><a className="no-underline" href="#price">السعر</a><a className="no-underline" href="/">الدعوات</a></nav><a className="pill bg-none [background-position:0%_0%] [background-size:auto_auto] [background-repeat:repeat] [background-origin:padding-box] [background-clip:border-box] [background-attachment:scroll] bg-(--olive) rounded-[30px] text-[14.5px] font-bold no-underline" href="/memories/designshtml-57b0c5498cb02fe5">اطلبي</a></div>
+        <div className="in items-center flex h-[60px] justify-between max-w-[1080px]"><a className="bk items-center bg-none [background-position:0%_0%] [background-size:auto_auto] [background-repeat:repeat] [background-origin:padding-box] [background-clip:border-box] [background-attachment:scroll] bg-site-import-muted rounded-[30px] [box-shadow:rgba(169,110,122,0.35)_0px_0px_0px_1px_inset] inline-flex text-[14px] font-bold gap-[4px] no-underline" aria-label="رجوع لفرحتنا" href="/"><span className="text-[16px]">→</span> فرحتنا</a><a className="logo font-[family-name:var(--ruq)] text-[26px] leading-none no-underline" href="/">فرحتنا<small className="text-(--gold2) block font-[family-name:var(--latin)] text-[12px] tracking-[2px]">MEMORIES</small></a><nav className="text-(--sage2) text-[14.5px] gap-[18px]"><a className="no-underline" href="#how">إزاي بيشتغل</a><a className="no-underline" href="#demo">جرّبي بنفسك</a><a className="no-underline" href="#album">ألبومكم</a><a className="no-underline" href="#price">السعر</a><a className="no-underline" href="/">الدعوات</a></nav><a className="pill bg-none [background-position:0%_0%] [background-size:auto_auto] [background-repeat:repeat] [background-origin:padding-box] [background-clip:border-box] [background-attachment:scroll] bg-(--olive) rounded-[30px] text-[14.5px] font-bold no-underline" href="/memories/designs.html">اطلبي</a></div>
       </header>
       <ImportedSection />
       <ImportedSection2 />
@@ -26,7 +32,7 @@ function Index() {
       <section className="band [background:linear-gradient(170deg,rgb(90,44,54),rgb(74,38,45))] text-[#f5ead3] text-center">
         <h2 className="text-[#fff4dd] font-[family-name:var(--ruq)] text-[clamp(28px,6vw,40px)] leading-[1.4]">ذكريات فرحكم تستاهل تتجمع</h2>
         <p className="opacity-85">كل صورة صوّرها حد بيحبكم، في مكان واحد.</p>
-        <a className="b1 items-center [background:linear-gradient(rgb(216,185,127),rgb(176,138,78))] rounded-[16px] [box-shadow:rgba(74,38,45,0.8)_0px_14px_28px_-14px] inline-flex text-[16.5px] font-bold gap-[8px] justify-center no-underline" href="/memories/designshtml-57b0c5498cb02fe5">اطلبي ألبوم الذكريات</a>
+        <a className="b1 items-center [background:linear-gradient(rgb(216,185,127),rgb(176,138,78))] rounded-[16px] [box-shadow:rgba(74,38,45,0.8)_0px_14px_28px_-14px] inline-flex text-[16.5px] font-bold gap-[8px] justify-center no-underline" href="/memories/designs.html">اطلبي ألبوم الذكريات</a>
       </section>
       <footer className="text-(--mute) text-[13.5px] text-center">ألبوم الذكريات من <a className="font-semibold no-underline" href="/">فرحتنا 💌</a> · دعوات زفاف رقمية</footer>
     </>
@@ -292,6 +298,8 @@ function ImportedSectionQR() {
 }
 
 function ImportedSection3() {
+  const [theme, setTheme] = useState<"sage" | "blush">("sage");
+  const demoSrc = theme === "sage" ? "https://farhetnainvite.com/m/index.html#demo=sage" : "https://farhetnainvite.com/m/index.html?d=blush#demo=blush";
   return (
     <section className="s" id="demo">
       <div className="in demo items-center grid gap-[40px] max-w-[1080px]">
@@ -334,13 +342,13 @@ function ImportedSection3() {
           </ul>
         </div>
         <div className="rv on [scroll-margin-top:84px]" id="tryIt">
-          <div className="pick grid gap-[10px] grid-cols-[1fr_1fr] max-w-[88vw] w-[330px]" role="tablist" aria-label="اختاري التصميم"><button className="op on items-center bg-none [background-position:0%_0%] [background-size:auto_auto] [background-repeat:repeat] [background-origin:padding-box] [background-clip:border-box] [background-attachment:scroll] bg-(--paper) border-[1.5px] border-solid border-[#c3a06640] border-(--gold2)! rounded-[16px] [box-shadow:0_10px_22px_-16px_rgba(80,62,30,.7),inset_0_0_0_1px_var(--gold2)] cursor-pointer flex gap-[10px] text-right [color:inherit] [font:inherit]" type="button" role="tab" aria-selected="true"><img className="rounded-[10px] block flex-none h-[60px] max-w-full object-cover w-[44px]" src="/site-assets/a78364cdf70bbe1b.webp" alt="" loading="lazy" /><span><b className="block font-[family-name:var(--latin)] text-[17px] leading-[1.2]">Sage</b><small className="text-(--mute) text-[12.5px]">زيتون ورخام</small></span></button><button className="op items-center bg-none [background-position:0%_0%] [background-size:auto_auto] [background-repeat:repeat] [background-origin:padding-box] [background-clip:border-box] [background-attachment:scroll] bg-(--paper) border-[1.5px] border-solid border-[#c3a06640] rounded-[16px] cursor-pointer flex gap-[10px] text-right [color:inherit] [font:inherit]" type="button" data-t="blush" role="tab" aria-selected="false"><img className="rounded-[10px] block flex-none h-[60px] max-w-full object-cover w-[44px]" src="/site-assets/2f0b60128dff2519.webp" alt="" loading="lazy" /><span><b className="block font-[family-name:var(--latin)] text-[17px] leading-[1.2]">Blush</b><small className="text-(--mute) text-[12.5px]">بحيرة وورد</small></span></button></div>
-          <div className="dev aspect-[9/18.6] [box-shadow:rgba(45,25,28,0.6)_0px_40px_60px_-26px,rgb(58,60,53)_0px_0px_0px_2px_inset] max-w-[88vw]" id="dev">
+          <div className="pick grid gap-[10px] grid-cols-[1fr_1fr] max-w-[88vw] w-[330px]" role="tablist" aria-label="اختاري التصميم"><button className={theme === "sage" ? ON_OP : OFF_OP} type="button" role="tab" aria-selected={theme === "sage"} onClick={() => setTheme("sage")}><img className="rounded-[10px] block flex-none h-[60px] max-w-full object-cover w-[44px]" src="/site-assets/a78364cdf70bbe1b.webp" alt="" loading="lazy" /><span><b className="block font-[family-name:var(--latin)] text-[17px] leading-[1.2]">Sage</b><small className="text-(--mute) text-[12.5px]">زيتون ورخام</small></span></button><button className={theme === "blush" ? ON_OP : OFF_OP} type="button" role="tab" aria-selected={theme === "blush"} onClick={() => setTheme("blush")}><img className="rounded-[10px] block flex-none h-[60px] max-w-full object-cover w-[44px]" src="/site-assets/2f0b60128dff2519.webp" alt="" loading="lazy" /><span><b className="block font-[family-name:var(--latin)] text-[17px] leading-[1.2]">Blush</b><small className="text-(--mute) text-[12.5px]">بحيرة وورد</small></span></button></div>
+          <div className={(theme === "blush" ? "blush " : "") + "dev aspect-[9/18.6] [box-shadow:rgba(45,25,28,0.6)_0px_40px_60px_-26px,rgb(58,60,53)_0px_0px_0px_2px_inset] max-w-[88vw]"} id="dev">
             <div className="scr bg-none [background-position:0%_0%] [background-size:auto_auto] [background-repeat:repeat] [background-origin:padding-box] [background-clip:border-box] [background-attachment:scroll] bg-site-import-accent rounded-[36px] h-full overflow-hidden w-full">
-              <iframe sandbox="allow-scripts allow-forms allow-presentation allow-popups" className="bg-none [background-position:0%_0%] [background-size:auto_auto] [background-repeat:repeat] [background-origin:padding-box] [background-clip:border-box] [background-attachment:scroll] bg-(--ivory) block h-full w-full [border:0px]" id="devF" src="https://farhetnainvite.com/m/index.html#demo=sage" title="تجربة صفحة الضيف" loading="lazy" />
+              <iframe sandbox="allow-scripts allow-forms allow-presentation allow-popups" className="bg-none [background-position:0%_0%] [background-size:auto_auto] [background-repeat:repeat] [background-origin:padding-box] [background-clip:border-box] [background-attachment:scroll] bg-(--ivory) block h-full w-full [border:0px]" id="devF" src={demoSrc} title="تجربة صفحة الضيف" loading="lazy" />
             </div>
           </div>
-          <p className="devcap text-(--mute) text-[14px] text-center">🔒 تجربة توضيحية: الصور اللي هتختاريها مش بتترفع على أي سيرفر.<br />مرّري جوه الموبايل وجرّبي · <a className="no-underline [font-weight:700]" style={{ color: "var(--gold2)" }} href="/m/indexhtml-6c967ea14134cb5c#demo=sage" id="devFull">افتحيها بملء الشاشة</a></p>
+          <p className="devcap text-(--mute) text-[14px] text-center">🔒 تجربة توضيحية: الصور اللي هتختاريها مش بتترفع على أي سيرفر.<br />مرّري جوه الموبايل وجرّبي · <a className="no-underline [font-weight:700]" style={{ color: "var(--gold2)" }} href={"/m/index.html#demo=" + theme} id="devFull">افتحيها بملء الشاشة</a></p>
         </div>
       </div>
     </section>
@@ -348,6 +356,9 @@ function ImportedSection3() {
 }
 
 function ImportedSection4() {
+  const [filter, setFilter] = useState<"all" | "p" | "v" | "m">("all");
+  const [downloadNote, setDownloadNote] = useState(false);
+  const shows = (kind: "p" | "v" | "m") => filter === "all" || filter === kind;
   return (
     <section className="s [background:linear-gradient(180deg,#f3ece0,var(--ivory))]" id="album">
       <div className="in max-w-[1080px]">
@@ -361,40 +372,40 @@ function ImportedSection4() {
         <div className="abox rv on bg-none [background-position:0%_0%] [background-size:auto_auto] [background-repeat:repeat] [background-origin:padding-box] [background-clip:border-box] [background-attachment:scroll] bg-(--paper) rounded-[26px] [box-shadow:rgba(80,62,30,0.6)_0px_30px_60px_-40px,rgba(195,160,102,0.25)_0px_0px_0px_1px_inset] max-w-[860px]">
           <div className="ahead items-center flex flex-wrap gap-[12px] justify-between [border-bottom:1px_solid_rgb(239,230,214)]">
             <div className="t text-(--olive) font-[family-name:var(--ruq)] text-[26px] leading-[1.2]">أحمد &amp; مريم<small className="text-(--mute) block font-[family-name:var(--naskh)] text-[13px] font-normal">١٢٨ صورة · ١٤ فيديو · ٣٧ تهنئة</small></div>
-            <button className="dlall [background:linear-gradient(rgb(212,180,122),rgb(179,141,82))] rounded-[12px] text-[#fffaf0] cursor-pointer text-[14px]! font-bold! [border:0px] [font:inherit]" type="button" id="dlDemo">⬇️ نزّلي الكل</button>
+            <button className="dlall [background:linear-gradient(rgb(212,180,122),rgb(179,141,82))] rounded-[12px] text-[#fffaf0] cursor-pointer text-[14px]! font-bold! [border:0px] [font:inherit]" type="button" id="dlDemo" onClick={() => { setDownloadNote(true); window.setTimeout(() => setDownloadNote(false), 2600); }}>{downloadNote ? "✓ ده مثال — في ألبومك هيتنزل كله" : "⬇️ نزّلي الكل"}</button>
           </div>
           <div className="tabs flex gap-[8px] overflow-x-auto [scrollbar-width:none]" id="tabs">
-            <button className="on bg-none [background-position:0%_0%] [background-size:auto_auto] [background-repeat:repeat] [background-origin:padding-box] [background-clip:border-box] [background-attachment:scroll] bg-(--olive) rounded-[30px] text-[#fbf3e3] cursor-pointer text-[14px]! whitespace-nowrap [border:0px] [font:inherit]">الكل</button>
-            <button className="bg-none [background-position:0%_0%] [background-size:auto_auto] [background-repeat:repeat] [background-origin:padding-box] [background-clip:border-box] [background-attachment:scroll] bg-[#f4eee3] rounded-[30px] text-(--sage2) cursor-pointer text-[14px]! whitespace-nowrap [border:0px] [font:inherit]">الصور</button>
-            <button className="bg-none [background-position:0%_0%] [background-size:auto_auto] [background-repeat:repeat] [background-origin:padding-box] [background-clip:border-box] [background-attachment:scroll] bg-[#f4eee3] rounded-[30px] text-(--sage2) cursor-pointer text-[14px]! whitespace-nowrap [border:0px] [font:inherit]">الفيديوهات</button>
-            <button className="bg-none [background-position:0%_0%] [background-size:auto_auto] [background-repeat:repeat] [background-origin:padding-box] [background-clip:border-box] [background-attachment:scroll] bg-[#f4eee3] rounded-[30px] text-(--sage2) cursor-pointer text-[14px]! whitespace-nowrap [border:0px] [font:inherit]">التهاني</button>
+            <button type="button" className={filter === "all" ? ON_TAB : OFF_TAB} onClick={() => setFilter("all")}>الكل</button>
+            <button type="button" className={filter === "p" ? ON_TAB : OFF_TAB} onClick={() => setFilter("p")}>الصور</button>
+            <button type="button" className={filter === "v" ? ON_TAB : OFF_TAB} onClick={() => setFilter("v")}>الفيديوهات</button>
+            <button type="button" className={filter === "m" ? ON_TAB : OFF_TAB} onClick={() => setFilter("m")}>التهاني</button>
           </div>
           <div className="ag grid grid-cols-[repeat(3,1fr)] [@media(max-width:600px)]:grid-cols-[repeat(3,1fr)]" id="ag">
-            <div className="x aspect-square rounded-[14px] overflow-hidden relative" style={{ backgroundImage: "url(\"/site-assets/50bfe515b7335f5c.webp\")" }}>
+            <div hidden={!shows("p")} className="x aspect-square rounded-[14px] overflow-hidden relative" style={{ backgroundImage: "url(\"/site-assets/50bfe515b7335f5c.webp\")" }}>
               <span className="by [background:linear-gradient(transparent,rgba(30,28,20,0.6))] text-white text-[11.5px] top-auto right-0 bottom-0 left-0 absolute">من خالتو سهير</span>
             </div>
-            <div className="x aspect-square rounded-[14px] overflow-hidden relative" style={{ backgroundImage: "url(\"/site-assets/7e0ea5d5f97aba30.webp\")" }}>
+            <div hidden={!shows("v")} className="x aspect-square rounded-[14px] overflow-hidden relative" style={{ backgroundImage: "url(\"/site-assets/7e0ea5d5f97aba30.webp\")" }}>
               <span className="pl bg-none [background-position:0%_0%] [background-size:auto_auto] [background-repeat:repeat] [background-origin:padding-box] [background-clip:border-box] [background-attachment:scroll] bg-[#ffffffd9] rounded-[50%] text-(--olive) text-[14px] h-[38px] left-1/2 place-items-center absolute top-1/2 w-[38px]">▶</span>
               <span className="by [background:linear-gradient(transparent,rgba(30,28,20,0.6))] text-white text-[11.5px] top-auto right-0 bottom-0 left-0 absolute">من كريم</span>
             </div>
-            <div className="x aspect-square rounded-[14px] overflow-hidden relative" style={{ backgroundImage: "url(\"/site-assets/51c9fe94672a8665.webp\")" }}>
+            <div hidden={!shows("p")} className="x aspect-square rounded-[14px] overflow-hidden relative" style={{ backgroundImage: "url(\"/site-assets/51c9fe94672a8665.webp\")" }}>
               <span className="by [background:linear-gradient(transparent,rgba(30,28,20,0.6))] text-white text-[11.5px] top-auto right-0 bottom-0 left-0 absolute">من سلمى</span>
             </div>
-            <div className="m aspect-auto [background:linear-gradient(160deg,rgb(253,246,239),rgb(246,233,225))] rounded-[14px] [box-shadow:rgb(240,220,207)_0px_0px_0px_1px_inset] flex-col text-[14px] col-start-1 col-end-[-1] justify-between leading-[1.8] min-h-full">
+            <div hidden={!shows("m")} className="m aspect-auto [background:linear-gradient(160deg,rgb(253,246,239),rgb(246,233,225))] rounded-[14px] [box-shadow:rgb(240,220,207)_0px_0px_0px_1px_inset] flex-col text-[14px] col-start-1 col-end-[-1] justify-between leading-[1.8] min-h-full">
               <span>«ربنا يسعدكم ويتمم بخير، كانت ليلة من أحلى ليالي العمر 🤍»</span>
               <b className="text-[12.5px]">— نور، صاحبة العروسة</b>
             </div>
-            <div className="x aspect-square rounded-[14px] overflow-hidden relative" style={{ backgroundImage: "url(\"/site-assets/ee496d4027bb6f8c.webp\")" }}>
+            <div hidden={!shows("p")} className="x aspect-square rounded-[14px] overflow-hidden relative" style={{ backgroundImage: "url(\"/site-assets/ee496d4027bb6f8c.webp\")" }}>
               <span className="by [background:linear-gradient(transparent,rgba(30,28,20,0.6))] text-white text-[11.5px] top-auto right-0 bottom-0 left-0 absolute">من عمو حسن</span>
             </div>
-            <div className="x aspect-square rounded-[14px] overflow-hidden relative" style={{ backgroundImage: "url(\"/site-assets/50bfe515b7335f5c.webp\")", backgroundPosition: "50% 20%" } as CSSProperties}>
+            <div hidden={!shows("v")} className="x aspect-square rounded-[14px] overflow-hidden relative" style={{ backgroundImage: "url(\"/site-assets/50bfe515b7335f5c.webp\")", backgroundPosition: "50% 20%" } as CSSProperties}>
               <span className="pl bg-none [background-position:0%_0%] [background-size:auto_auto] [background-repeat:repeat] [background-origin:padding-box] [background-clip:border-box] [background-attachment:scroll] bg-[#ffffffd9] rounded-[50%] text-(--olive) text-[14px] h-[38px] left-1/2 place-items-center absolute top-1/2 w-[38px]">▶</span>
               <span className="by [background:linear-gradient(transparent,rgba(30,28,20,0.6))] text-white text-[11.5px] top-auto right-0 bottom-0 left-0 absolute">من ياسمين</span>
             </div>
-            <div className="x aspect-square rounded-[14px] overflow-hidden relative" style={{ backgroundImage: "url(\"/site-assets/7e0ea5d5f97aba30.webp\")", backgroundPosition: "50% 30%" } as CSSProperties}>
+            <div hidden={!shows("p")} className="x aspect-square rounded-[14px] overflow-hidden relative" style={{ backgroundImage: "url(\"/site-assets/7e0ea5d5f97aba30.webp\")", backgroundPosition: "50% 30%" } as CSSProperties}>
               <span className="by [background:linear-gradient(transparent,rgba(30,28,20,0.6))] text-white text-[11.5px] top-auto right-0 bottom-0 left-0 absolute">من ماما</span>
             </div>
-            <div className="m aspect-auto [background:linear-gradient(160deg,rgb(253,246,239),rgb(246,233,225))] rounded-[14px] [box-shadow:rgb(240,220,207)_0px_0px_0px_1px_inset] flex-col text-[14px] col-start-1 col-end-[-1] justify-between leading-[1.8] min-h-full">
+            <div hidden={!shows("m")} className="m aspect-auto [background:linear-gradient(160deg,rgb(253,246,239),rgb(246,233,225))] rounded-[14px] [box-shadow:rgb(240,220,207)_0px_0px_0px_1px_inset] flex-col text-[14px] col-start-1 col-end-[-1] justify-between leading-[1.8] min-h-full">
               <span>«ألف مبروك يا أحمد! أخيرًا 😂 ربنا يجعلها بداية كل خير.»</span>
               <b className="text-[12.5px]">— محمود، صاحب العريس</b>
             </div>
@@ -477,7 +488,7 @@ function ImportedSection6() {
               <li>صور وفيديوهات وتهاني</li>
               <li>ألبوم خاص بكود + تنزيل الكل</li>
             </ul>
-            <a className="b1 items-center [background:linear-gradient(rgb(216,185,127),rgb(176,138,78))] rounded-[16px] [box-shadow:rgba(74,38,45,0.8)_0px_14px_28px_-14px] inline-flex text-[16.5px] font-bold gap-[8px] justify-center no-underline w-full" href="/memories/designshtml-57b0c5498cb02fe5" id="orderBtn">اطلبي ألبومك</a>
+            <a className="b1 items-center [background:linear-gradient(rgb(216,185,127),rgb(176,138,78))] rounded-[16px] [box-shadow:rgba(74,38,45,0.8)_0px_14px_28px_-14px] inline-flex text-[16.5px] font-bold gap-[8px] justify-center no-underline w-full" href="/memories/designs.html" id="orderBtn">اطلبي ألبومك</a>
           </div>
           <div className="pc rv on bg-none [background-position:0%_0%] [background-size:auto_auto] [background-repeat:repeat] [background-origin:padding-box] [background-clip:border-box] [background-attachment:scroll] bg-(--paper) rounded-[26px] [box-shadow:rgba(80,62,30,0.6)_0px_26px_50px_-36px,rgba(195,160,102,0.3)_0px_0px_0px_1px_inset] relative text-center"><span className="bd [background:linear-gradient(rgb(216,185,127),rgb(176,138,78))] rounded-[30px] text-[#fffaf0] text-[12.5px] font-bold left-1/2 absolute top-[-13px] whitespace-nowrap">مع دعوة من فرحتنا</span><h3 className="text-[19px]">مع دعوة من فرحتنا</h3><div className="amt font-[family-name:var(--latin)] text-[62px] font-semibold leading-[1.1]"><span className="plus text-(--gold2) text-[0.6em] [vertical-align:0.35em]">+</span><span className="pa">١٠</span><small className="font-[family-name:var(--naskh)] text-[17px] font-medium">دولار</small></div><div className="text-[14px] opacity-80"><b>سعر إضافة</b> على دعوة من فرحتنا، مش سعر ألبوم لوحده</div><div className="ex bg-none [background-position:0%_0%] [background-size:auto_auto] [background-repeat:repeat] [background-origin:padding-box] [background-clip:border-box] [background-attachment:scroll] bg-[#f6efe2] rounded-[12px] text-(--ink) text-[14px]">مثال: دعوة فاخرة <b>١١</b> + الألبوم <b>١٠</b> = <b>٢١ دولار</b></div><ul className="grid text-[15px] gap-[8px] list-none text-right"><li>كل مميزات الألبوم</li><li>الكارت بنفس ألوان دعوتك</li><li>كل حاجة من نفس الحساب</li></ul><a className="b2 items-center bg-none [background-position:0%_0%] [background-size:auto_auto] [background-repeat:repeat] [background-origin:padding-box] [background-clip:border-box] [background-attachment:scroll] bg-(--paper) rounded-[16px] [box-shadow:rgba(148,86,99,0.6)_0px_0px_0px_1.5px_inset] inline-flex text-[16.5px] font-bold gap-[8px] justify-center no-underline w-full" href="https://wa.me/201280067110?text=%D8%B9%D8%A7%D9%8A%D8%B2%D8%A9%20%D8%A3%D8%B6%D9%8A%D9%81%20%D8%A3%D9%84%D8%A8%D9%88%D9%85%20%D8%A7%D9%84%D8%B0%D9%83%D8%B1%D9%8A%D8%A7%D8%AA%20(%D9%A2%D9%A4%D9%A9%20%D8%AC%D9%86%D9%8A%D9%87)%20%D8%B9%D9%84%D9%89%20%D8%AF%D8%B9%D9%88%D8%AA%D9%8A" rel="noopener" target="_blank">ضيفيه على دعوتك · واتساب</a><a className="pl2 block text-[13.5px] text-center underline underline-offset-4" href="/#designs">لسه ما اخترتيش دعوة؟ شوفي التصميمات</a></div>
         </div>
@@ -485,9 +496,7 @@ function ImportedSection6() {
         <div className="fg-sw items-center flex text-[13px] gap-[6px] justify-center opacity-85">
           <span>🌍 الأسعار لـ</span>
           <div>
-            <span role="combobox" aria-autocomplete="list" aria-expanded="false" aria-owns="bb-customSelect-Ck1Wi-panel" aria-activedescendant="bb-customSelect-Ck1Wi-selectedOption" tabIndex={0}>
-              <span>أمريكا</span>
-            </span>
+            
             <select className="bg-none [background-position:0%_0%] [background-size:auto_auto] [background-repeat:repeat] [background-origin:padding-box] [background-clip:border-box] [background-attachment:scroll] bg-transparent border border-solid border-[#0000002e] rounded-[99px] text-[13px] [color:inherit] [font-family:inherit] [font-feature-settings:inherit] [font-kerning:inherit] [font-language-override:inherit] [font-optical-sizing:inherit] [font-size-adjust:inherit] [font-stretch:inherit] [font-style:inherit] [font-variant:inherit] [font-variation-settings:inherit] [font-weight:inherit] [line-height:inherit]" aria-label="الدولة" tabIndex={-1} defaultValue="US">
               <option value="EG">مصر</option>
               <option value="SA">السعودية</option>
@@ -499,27 +508,12 @@ function ImportedSection6() {
               <option value="JO">الأردن</option>
               <option value="GB">بريطانيا</option>
               <option value="EU">أوروبا</option>
-              <option value="US" selected>أمريكا</option>
+              <option value="US">أمريكا</option>
               <option value="CA">كندا</option>
               <option value="AU">أستراليا</option>
               <option value="XX">دولة تانية</option>
             </select>
-            <div id="bb-customSelect-Ck1Wi-panel" role="listbox">
-              <div role="option">مصر</div>
-              <div role="option">السعودية</div>
-              <div role="option">الإمارات</div>
-              <div role="option">الكويت</div>
-              <div role="option">قطر</div>
-              <div role="option">البحرين</div>
-              <div role="option">عُمان</div>
-              <div role="option">الأردن</div>
-              <div role="option">بريطانيا</div>
-              <div role="option">أوروبا</div>
-              <div role="option" id="bb-customSelect-Ck1Wi-selectedOption">أمريكا</div>
-              <div role="option">كندا</div>
-              <div role="option">أستراليا</div>
-              <div role="option">دولة تانية</div>
-            </div>
+            
           </div>
         </div>
         <p />
