@@ -68,6 +68,25 @@ a{color:inherit;text-decoration:none}
 <script src="themes.js"></script>
 <script src="card.js"></script>
 <script src="../fa.js"></script>
-
+<script>
+(()=>{
+const TH=window.FMThemes,grid=document.getElementById("grid");
+const POS={sage:{py:"120px",my:"46px"},blush:{py:"98px"}};
+const TAG={sage:"الأكثر فخامة",blush:"جديد"};
+TH.list.forEach(id=>{const t=TH.all[id],c=t.c,p=POS[id]||{};
+  const d=document.createElement("article");d.className="dz";
+  d.style.cssText=`--gbg:url("${t.guest}");--tint:${c.tint};--n:${c.name};--b1:${c.btn1};--b2:${c.btn2};--bt:${c.btnText};--acc:${c.accent};--p1:${id==="blush"?"#d29aa0":c.btn1};--p2:${id==="blush"?"#b27178":c.btn2};--py:${p.py||"96px"};--my:${p.my||"46px"}`;
+  d.innerHTML=`<div class="pv">${TAG[id]?`<span class="tag">${TAG[id]}</span>`:""}
+      <div class="qc"><canvas></canvas></div>
+      <div class="ph"><div class="s">${id==="sage"?'<span class="mono">A &amp; M</span>':""}<div class="t"><div class="nm">أحمد<i>&amp;</i>مريم</div><div class="dt">الجمعة ١٨ ديسمبر</div></div><div class="bt">📸 شارك صورك وفيديوهاتك</div></div></div></div>
+    <div class="bd"><h3 dir="ltr" style="text-align:right">${t.name}</h3><div class="ar">${t.ar}</div><p>${t.desc}</p>
+      <div class="chips"><span>صفحة الضيوف</span><span>كارت QR</span><span>لوحة الألبوم</span></div>
+      <div class="row"><a class="try" href="../m/index.html#demo=${id}">جربي 📱</a><a class="pick" href="order.html?t=${id}">اختاري التصميم</a></div></div>`;
+  grid.appendChild(d);
+  FMCard.draw(d.querySelector("canvas"),{groom:"أحمد",bride:"مريم",date:"2026-12-18",url:"https://farhetnainvite.com/m/#demo",theme:id});
+  d.querySelector(".pick").addEventListener("click",()=>{try{window.fbq&&fbq("track","InitiateCheckout",{content_name:"memories-"+id})}catch(e){}});
+});
+})();
+</script>
 </body>
 </html>
