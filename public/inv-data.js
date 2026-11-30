@@ -223,7 +223,7 @@ if(mode){document.addEventListener("DOMContentLoaded",function(){
   var key=(location.pathname.split("/").filter(Boolean)[0]||"invite");
   function el(){
     var en=(document.documentElement.lang||"").slice(0,2)==="en";
-    var wa="https://wa.me/201280067110?text="+encodeURIComponent(en?"Hello Farhetna 🤍 I saw one of your invitations and I'd like one like it":"أهلًا فرحتنا 🤍 شفت دعوة من تصميمكم وعايز أعمل دعوة زيها");
+    var wa="https://wa.me/201060692738?text="+encodeURIComponent(en?"Hello Farhetna 🤍 I saw one of your invitations and I'd like one like it":"أهلًا فرحتنا 🤍 شفت دعوة من تصميمكم وعايز أعمل دعوة زيها");
     var f=document.createElement("div");f.id="farhetnaMw";f.setAttribute("dir",en?"ltr":"rtl");
     f.innerHTML='<style>#farhetnaMw{position:relative;z-index:1;clear:both;padding:26px 16px calc(34px + env(safe-area-inset-bottom));text-align:center;font-family:inherit}'+
       '#farhetnaMw .c{display:inline-block;padding:14px 18px 12px;border-radius:22px;background:rgba(255,251,245,.9);color:#4a1f29;box-shadow:0 10px 26px -14px rgba(40,10,15,.55),inset 0 0 0 1px rgba(199,154,75,.45);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}'+
@@ -248,7 +248,7 @@ if(mode){document.addEventListener("DOMContentLoaded",function(){
   /* designs that already end with «صمّمي دعوتك مع فرحتنا» keep their own line; we only add the WhatsApp link under it */
   function waOnly(link){var en=(document.documentElement.lang||"").slice(0,2)==="en";
     var w=document.createElement("a");w.id="farhetnaMw";w.target="_blank";w.rel="noopener";
-    w.href="https://wa.me/201280067110?text="+encodeURIComponent(en?"Hello Farhetna 🤍 I saw one of your invitations and I'd like one like it":"أهلًا فرحتنا 🤍 شفت دعوة من تصميمكم وعايز أعمل دعوة زيها");
+    w.href="https://wa.me/201060692738?text="+encodeURIComponent(en?"Hello Farhetna 🤍 I saw one of your invitations and I'd like one like it":"أهلًا فرحتنا 🤍 شفت دعوة من تصميمكم وعايز أعمل دعوة زيها");
     w.style.cssText="display:block;width:max-content;margin:8px auto 0;font-size:.85em;opacity:.8;color:inherit;text-decoration:none";
     w.textContent=en?"💬 Chat with us on WhatsApp":"💬 كلّمنا واتساب";
     try{var u=new URL(link.href);u.searchParams.set("utm_source","invite");u.searchParams.set("utm_medium","footer");u.searchParams.set("utm_campaign",key);link.href=u.toString()}catch(e){}
