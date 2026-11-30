@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#f7f1e8">
 <meta name="robots" content="noindex">
-<title>ألبوم الذكريات · فرحتنا</title>
+<title>ألبوم الذكريات · Lamsa design</title>
 <meta property="og:title" content="شاركونا صوركم من الفرح 📸">
-<meta property="og:description" content="ألبوم ذكريات الفرح من فرحتنا — ارفعوا صوركم وفيديوهاتكم في ثواني.">
+<meta property="og:description" content="ألبوم ذكريات الفرح من Lamsa design — ارفعوا صوركم وفيديوهاتكم في ثواني.">
 <meta property="og:image" content="https://farhetnainvite.com/og.jpg">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -288,7 +288,7 @@ body.t-blush .hero{padding-top:min(26vh,210px)}
     <p class="priv"><svg viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="10" rx="2.2"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/></svg>
       <span>اللي بترفعه بيوصل للعروسين بس. الألبوم مقفول، ومحدش من الضيوف يقدر يشوف صور غيره. برفعك للصور إنت موافق إن العروسين يحتفظوا بيها.</span></p>
 
-    <div class="foot">ألبوم الذكريات من <a href="/memories?utm_source=album&utm_medium=guest">فرحتنا 💌</a></div>
+    <div class="foot">ألبوم الذكريات من <a href="/memories?utm_source=album&utm_medium=guest">Lamsa design 💌</a></div>
   </div>
 </main>
 <div class="toast" id="toast"></div>
@@ -316,7 +316,7 @@ function fmtDate(d){if(!d)return"";try{const x=new Date(d+"T12:00:00");if(isNaN(
 const ini=s=>{const m=(s||"").trim().match(/[A-Za-z]/);return m?m[0].toUpperCase():""};
 
 function paint(a){
-  A=a;document.title=`ألبوم ${a.groom} و${a.bride} · فرحتنا`;
+  A=a;document.title=`ألبوم ${a.groom} و${a.bride} · Lamsa design`;
   $("names").innerHTML="";const n1=document.createTextNode(a.groom||""),amp=document.createElement("span"),n2=document.createTextNode(a.bride||"");
   amp.className="amp";amp.textContent="&";$("names").append(n1,amp,n2);
   const m=(ini(a.groomEn)&&ini(a.brideEn))?ini(a.groomEn)+"&"+ini(a.brideEn):"♡";$("mono").textContent=m;

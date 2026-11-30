@@ -1,4 +1,4 @@
-/* QRCode for JavaScript — Copyright (c) 2009 Kazuhiko Arase — MIT license (http://www.opensource.org/licenses/mit-license.php). Browser bundle for Farhetna. */
+/* QRCode for JavaScript — Copyright (c) 2009 Kazuhiko Arase — MIT license (http://www.opensource.org/licenses/mit-license.php). Browser bundle for Lamsa design. */
 (function(){var M={},C={};function R(n){n=n.replace("./","").replace(/\.js$/,"");if(C[n])return C[n].exports;var m={exports:{}};C[n]=m;M[n](m,m.exports);return m.exports}
 M["QR8bitByte"]=function(module,exports){var require=R;
 var QRMode = require('./QRMode');

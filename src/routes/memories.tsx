@@ -4,7 +4,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import capturedCSS from "../styles/pages/memories.css?raw";
 
 export const Route = createFileRoute("/memories")({
-  head: () => ({ meta: [{ title: "ألبوم الذكريات | فرحتنا Memories" }, { name: "description", content: "ألبوم ذكريات الفرح: كارت QR على الترابيزات، والضيوف يرفعوا صورهم وفيديوهاتهم وتهانيهم من موبايلهم من غير تطبيق، وكلها توصل للعروسين في ألبوم خاص." }, { property: "og:title", content: "ألبوم ذكريات فرحتنا — كل صور فرحك في مكان واحد" }, { property: "og:description", content: "الضيوف يمسحوا الـQR ويرفعوا صورهم وفيديوهاتهم في ثواني، من غير تطبيق ولا تسجيل." }, { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary_large_image" }] }),
+  head: () => ({ meta: [{ title: "ألبوم الذكريات | Lamsa design Memories" }, { name: "description", content: "ألبوم ذكريات الفرح: كارت QR على الترابيزات، والضيوف يرفعوا صورهم وفيديوهاتهم وتهانيهم من موبايلهم من غير تطبيق، وكلها توصل للعروسين في ألبوم خاص." }, { property: "og:title", content: "ألبوم ذكريات Lamsa design — كل صور فرحك في مكان واحد" }, { property: "og:description", content: "الضيوف يمسحوا الـQR ويرفعوا صورهم وفيديوهاتهم في ثواني، من غير تطبيق ولا تسجيل." }, { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary_large_image" }] }),
   staticData: { importedDocument: { html: { "dir": "rtl", "lang": "ar" }, body: {  } } },
   component: Index,
 });
@@ -19,7 +19,7 @@ function Index() {
     <>
       <style>{capturedCSS}</style>
       <header className="top bg-none [background-position:0%_0%] [background-size:auto_auto] [background-repeat:repeat] [background-origin:padding-box] [background-clip:border-box] [background-attachment:scroll] bg-[#f7f1e8db] sticky top-0 z-20 [backdrop-filter:blur(10px)] [border-bottom:1px_solid_rgba(195,160,102,0.22)]">
-        <div className="in items-center flex h-[60px] justify-between max-w-[1080px]"><a className="bk items-center bg-none [background-position:0%_0%] [background-size:auto_auto] [background-repeat:repeat] [background-origin:padding-box] [background-clip:border-box] [background-attachment:scroll] bg-site-import-muted rounded-[30px] [box-shadow:rgba(169,110,122,0.35)_0px_0px_0px_1px_inset] inline-flex text-[14px] font-bold gap-[4px] no-underline" aria-label="رجوع لفرحتنا" href="/"><span className="text-[16px]">→</span> فرحتنا</a><a className="logo font-[family-name:var(--ruq)] text-[26px] leading-none no-underline" href="/">فرحتنا<small className="text-(--gold2) block font-[family-name:var(--latin)] text-[12px] tracking-[2px]">MEMORIES</small></a><nav className="text-(--sage2) text-[14.5px] gap-[18px]"><a className="no-underline" href="#how">إزاي بيشتغل</a><a className="no-underline" href="#demo">جرّبي بنفسك</a><a className="no-underline" href="#album">ألبومكم</a><a className="no-underline" href="#price">السعر</a><a className="no-underline" href="/">الدعوات</a></nav><a className="pill bg-none [background-position:0%_0%] [background-size:auto_auto] [background-repeat:repeat] [background-origin:padding-box] [background-clip:border-box] [background-attachment:scroll] bg-(--olive) rounded-[30px] text-[14.5px] font-bold no-underline" href="/memories/designs.html">اطلبي</a></div>
+        <div className="in items-center flex h-[60px] justify-between max-w-[1080px]"><a className="bk items-center bg-none [background-position:0%_0%] [background-size:auto_auto] [background-repeat:repeat] [background-origin:padding-box] [background-clip:border-box] [background-attachment:scroll] bg-site-import-muted rounded-[30px] [box-shadow:rgba(169,110,122,0.35)_0px_0px_0px_1px_inset] inline-flex text-[14px] font-bold gap-[4px] no-underline" aria-label="رجوع لـ Lamsa design" href="/"><span className="text-[16px]">→</span> Lamsa design</a><a className="logo font-[family-name:var(--ruq)] text-[26px] leading-none no-underline" href="/">Lamsa design<small className="text-(--gold2) block font-[family-name:var(--latin)] text-[12px] tracking-[2px]">MEMORIES</small></a><nav className="text-(--sage2) text-[14.5px] gap-[18px]"><a className="no-underline" href="#how">إزاي بيشتغل</a><a className="no-underline" href="#demo">جرّبي بنفسك</a><a className="no-underline" href="#album">ألبومكم</a><a className="no-underline" href="#price">السعر</a><a className="no-underline" href="/">الدعوات</a></nav><a className="pill bg-none [background-position:0%_0%] [background-size:auto_auto] [background-repeat:repeat] [background-origin:padding-box] [background-clip:border-box] [background-attachment:scroll] bg-(--olive) rounded-[30px] text-[14.5px] font-bold no-underline" href="/memories/designs.html">اطلبي</a></div>
       </header>
       <ImportedSection />
       <ImportedSection2 />
@@ -34,7 +34,7 @@ function Index() {
         <p className="opacity-85">كل صورة صوّرها حد بيحبكم، في مكان واحد.</p>
         <a className="b1 items-center [background:linear-gradient(rgb(216,185,127),rgb(176,138,78))] rounded-[16px] [box-shadow:rgba(74,38,45,0.8)_0px_14px_28px_-14px] inline-flex text-[16.5px] font-bold gap-[8px] justify-center no-underline" href="/memories/designs.html">اطلبي ألبوم الذكريات</a>
       </section>
-      <footer className="text-(--mute) text-[13.5px] text-center">ألبوم الذكريات من <a className="font-semibold no-underline" href="/">فرحتنا 💌</a> · دعوات زفاف رقمية</footer>
+      <footer className="text-(--mute) text-[13.5px] text-center">ألبوم الذكريات من <a className="font-semibold no-underline" href="/">Lamsa design 💌</a> · دعوات زفاف رقمية</footer>
     </>
   );
 }
@@ -44,8 +44,8 @@ function ImportedSection() {
     <section className="hero [background:radial-gradient(80%_60%_at_80%_10%,rgb(255,248,238)_0px,transparent_70%),radial-gradient(60%_50%_at_0px_100%,rgb(243,226,218)_0px,transparent_70%)] overflow-hidden relative">
       <div className="in items-center grid gap-[36px] max-w-[1080px] [@media(max-width:860px)]:text-center">
         <div>
-          <span className="tag items-center bg-none [background-position:0%_0%] [background-size:auto_auto] [background-repeat:repeat] [background-origin:padding-box] [background-clip:border-box] [background-attachment:scroll] bg-[#fbf3e4] rounded-[30px] [box-shadow:rgba(195,160,102,0.4)_0px_0px_0px_1px_inset] text-(--gold2) text-[13px] gap-[8px]">✨ جديد من فرحتنا</span>
-          <div className="kick text-(--gold2) font-[family-name:var(--latin)] text-[17px] italic tracking-[4px]">Farhetna Memories</div>
+          <span className="tag items-center bg-none [background-position:0%_0%] [background-size:auto_auto] [background-repeat:repeat] [background-origin:padding-box] [background-clip:border-box] [background-attachment:scroll] bg-[#fbf3e4] rounded-[30px] [box-shadow:rgba(195,160,102,0.4)_0px_0px_0px_1px_inset] text-(--gold2) text-[13px] gap-[8px]">✨ جديد من Lamsa design</span>
+          <div className="kick text-(--gold2) font-[family-name:var(--latin)] text-[17px] italic tracking-[4px]">Lamsa design Memories</div>
           <h1 className="text-(--olive) font-[family-name:var(--ruq)] text-[clamp(40px,9vw,64px)] font-bold leading-[1.3]">كل صور فرحكم<br />في <em className="[background:linear-gradient(rgb(214,183,124),rgb(163,125,67))_text] text-transparent not-italic">ألبوم واحد</em></h1>
           <p className="lead text-(--ink) max-w-[520px]">ضيوفك بيصوّروا فرحك من كل زاوية… خلّي كل الصور دي توصلك. كارت QR على الترابيزات، والضيوف يرفعوا صورهم وفيديوهاتهم من موبايلهم من غير تطبيق.</p>
           <ol className="flow text-(--olive) flex font-semibold list-none">
@@ -64,7 +64,7 @@ function ImportedSection() {
                 <path d="M15 5l-7 7 7 7" />
               </svg>
             </a>
-            <a className="b2 items-center bg-none [background-position:0%_0%] [background-size:auto_auto] [background-repeat:repeat] [background-origin:padding-box] [background-clip:border-box] [background-attachment:scroll] bg-(--paper) rounded-[16px] [box-shadow:rgba(148,86,99,0.6)_0px_0px_0px_1.5px_inset] inline-flex text-[16.5px] font-bold gap-[8px] justify-center no-underline [@media(max-width:860px)]:w-full" href="#price">اطلبي ألبومك · <span className="pr">١٥</span> دولار</a>
+            <a className="b2 items-center bg-none [background-position:0%_0%] [background-size:auto_auto] [background-repeat:repeat] [background-origin:padding-box] [background-clip:border-box] [background-attachment:scroll] bg-(--paper) rounded-[16px] [box-shadow:rgba(148,86,99,0.6)_0px_0px_0px_1.5px_inset] inline-flex text-[16.5px] font-bold gap-[8px] justify-center no-underline [@media(max-width:860px)]:w-full" href="#price">اطلبي ألبومك · <span className="pr">٣٩٩</span> جنيه</a>
           </div>
           <a className="seeal block text-[14.5px] font-bold underline underline-offset-5 [@media(max-width:860px)]:text-center" href="#album">👰 وشوفي ألبوم العروسين، ده اللي هيوصلك ←</a>
         </div>
@@ -120,7 +120,7 @@ function ImportedSection() {
               </div>
               <div className="cl text-(--mute) text-[4cqw]">امسحوا الكود بكاميرا الموبايل</div>
               <div className="cl text-(--mute) text-[4cqw]" style={{ marginTop: "4cqw" }}>🔒 الصور بتوصل للعروسين بس</div>
-              <div className="cf text-(--sage2) text-[4.2cqw]">١٨ ديسمبر ٢٠٢٦ · ألبوم ذكريات <b>فرحتنا</b></div>
+              <div className="cf text-(--sage2) text-[4.2cqw]">١٨ ديسمبر ٢٠٢٦ · ألبوم ذكريات <b>Lamsa design</b></div>
             </div>
           </div>
           <div className="float items-center bg-none [background-position:0%_0%] [background-size:auto_auto] [background-repeat:repeat] [background-origin:padding-box] [background-clip:border-box] [background-attachment:scroll] bg-(--paper) rounded-[14px] bottom-[70px] [box-shadow:rgba(80,62,30,0.5)_0px_12px_26px_-14px,rgba(195,160,102,0.3)_0px_0px_0px_1px_inset] flex text-[12.5px] gap-[8px] absolute right-[2%] whitespace-nowrap z-3">🤍 <span>«ألف مبروك يا مريم!»</span></div>
@@ -227,7 +227,7 @@ function ImportedSectionQR() {
                 </div>
                 <div className="cl text-(--mute) text-[4cqw]">امسحوا الكود بكاميرا الموبايل</div>
                 <div className="cl text-(--mute) text-[4cqw]" style={{ marginTop: "4cqw" }}>🔒 الصور بتوصل للعروسين بس</div>
-                <div className="cf text-(--sage2) text-[4.2cqw]">١٨ ديسمبر ٢٠٢٦ · ألبوم ذكريات <b>فرحتنا</b></div>
+                <div className="cf text-(--sage2) text-[4.2cqw]">١٨ ديسمبر ٢٠٢٦ · ألبوم ذكريات <b>Lamsa design</b></div>
               </div>
             </div>
             <figcaption className="text-(--mute) text-[13.5px] text-center">عاجي وذهبي</figcaption>
@@ -245,7 +245,7 @@ function ImportedSectionQR() {
                 </div>
                 <div className="cl text-[#cfc6ad] text-[4cqw]">امسحوا الكود بكاميرا الموبايل</div>
                 <div className="cl text-[#cfc6ad] text-[4cqw]" style={{ marginTop: "4cqw" }}>🔒 الصور بتوصل للعروسين بس</div>
-                <div className="cf text-[#d8cfb6] text-[4.2cqw]">١٨ ديسمبر ٢٠٢٦ · ألبوم ذكريات <b>فرحتنا</b></div>
+                <div className="cf text-[#d8cfb6] text-[4.2cqw]">١٨ ديسمبر ٢٠٢٦ · ألبوم ذكريات <b>Lamsa design</b></div>
               </div>
             </div>
             <figcaption className="text-(--mute) text-[13.5px] text-center">زيتوني فخم</figcaption>
@@ -285,7 +285,7 @@ function ImportedSectionQR() {
                 </div>
                 <div className="cl text-(--mute) text-[4cqw]">امسحوا الكود بكاميرا الموبايل</div>
                 <div className="cl text-(--mute) text-[4cqw]" style={{ marginTop: "4cqw" }}>🔒 الصور بتوصل للعروسين بس</div>
-                <div className="cf text-(--sage2) text-[4.2cqw]">١٨ ديسمبر ٢٠٢٦ · ألبوم ذكريات <b>فرحتنا</b></div>
+                <div className="cf text-(--sage2) text-[4.2cqw]">١٨ ديسمبر ٢٠٢٦ · ألبوم ذكريات <b>Lamsa design</b></div>
               </div>
             </div>
             <figcaption className="text-(--mute) text-[13.5px] text-center">بلاش وردي</figcaption>
@@ -478,8 +478,8 @@ function ImportedSection6() {
             <span className="bd [background:linear-gradient(rgb(216,185,127),rgb(176,138,78))] rounded-[30px] text-[#fffaf0] text-[12.5px] font-bold left-1/2 absolute top-[-13px] whitespace-nowrap">ألبوم الذكريات</span>
             <h3 className="text-[#fff6e2] text-[19px]">ألبوم الذكريات لوحده</h3>
             <div className="amt text-[#e7cf9c] font-[family-name:var(--latin)] text-[62px] font-semibold leading-[1.1]">
-              <span className="pr">١٥</span>
-              <small className="font-[family-name:var(--naskh)] text-[17px] font-medium">دولار</small>
+              <span className="pr">٣٩٩</span>
+              <small className="font-[family-name:var(--naskh)] text-[17px] font-medium">جنيه</small>
             </div>
             <div className="text-[14px] opacity-80">لو مش محتاجة دعوة — ويشتغل مع أي فرح</div>
             <ul className="grid text-[15px] gap-[8px] list-none text-right">
@@ -490,10 +490,10 @@ function ImportedSection6() {
             </ul>
             <a className="b1 items-center [background:linear-gradient(rgb(216,185,127),rgb(176,138,78))] rounded-[16px] [box-shadow:rgba(74,38,45,0.8)_0px_14px_28px_-14px] inline-flex text-[16.5px] font-bold gap-[8px] justify-center no-underline w-full" href="/memories/designs.html" id="orderBtn">اطلبي ألبومك</a>
           </div>
-          <div className="pc rv on bg-none [background-position:0%_0%] [background-size:auto_auto] [background-repeat:repeat] [background-origin:padding-box] [background-clip:border-box] [background-attachment:scroll] bg-(--paper) rounded-[26px] [box-shadow:rgba(80,62,30,0.6)_0px_26px_50px_-36px,rgba(195,160,102,0.3)_0px_0px_0px_1px_inset] relative text-center"><span className="bd [background:linear-gradient(rgb(216,185,127),rgb(176,138,78))] rounded-[30px] text-[#fffaf0] text-[12.5px] font-bold left-1/2 absolute top-[-13px] whitespace-nowrap">مع دعوة من فرحتنا</span><h3 className="text-[19px]">مع دعوة من فرحتنا</h3><div className="amt font-[family-name:var(--latin)] text-[62px] font-semibold leading-[1.1]"><span className="plus text-(--gold2) text-[0.6em] [vertical-align:0.35em]">+</span><span className="pa">١٠</span><small className="font-[family-name:var(--naskh)] text-[17px] font-medium">دولار</small></div><div className="text-[14px] opacity-80"><b>سعر إضافة</b> على دعوة من فرحتنا، مش سعر ألبوم لوحده</div><div className="ex bg-none [background-position:0%_0%] [background-size:auto_auto] [background-repeat:repeat] [background-origin:padding-box] [background-clip:border-box] [background-attachment:scroll] bg-[#f6efe2] rounded-[12px] text-(--ink) text-[14px]">مثال: دعوة فاخرة <b>١١</b> + الألبوم <b>١٠</b> = <b>٢١ دولار</b></div><ul className="grid text-[15px] gap-[8px] list-none text-right"><li>كل مميزات الألبوم</li><li>الكارت بنفس ألوان دعوتك</li><li>كل حاجة من نفس الحساب</li></ul><a className="b2 items-center bg-none [background-position:0%_0%] [background-size:auto_auto] [background-repeat:repeat] [background-origin:padding-box] [background-clip:border-box] [background-attachment:scroll] bg-(--paper) rounded-[16px] [box-shadow:rgba(148,86,99,0.6)_0px_0px_0px_1.5px_inset] inline-flex text-[16.5px] font-bold gap-[8px] justify-center no-underline w-full" href="https://wa.me/201060692738?text=%D8%B9%D8%A7%D9%8A%D8%B2%D8%A9%20%D8%A3%D8%B6%D9%8A%D9%81%20%D8%A3%D9%84%D8%A8%D9%88%D9%85%20%D8%A7%D9%84%D8%B0%D9%83%D8%B1%D9%8A%D8%A7%D8%AA%20(%D9%A2%D9%A4%D9%A9%20%D8%AC%D9%86%D9%8A%D9%87)%20%D8%B9%D9%84%D9%89%20%D8%AF%D8%B9%D9%88%D8%AA%D9%8A" rel="noopener" target="_blank">ضيفيه على دعوتك · واتساب</a><a className="pl2 block text-[13.5px] text-center underline underline-offset-4" href="/#designs">لسه ما اخترتيش دعوة؟ شوفي التصميمات</a></div>
+          <div className="pc rv on bg-none [background-position:0%_0%] [background-size:auto_auto] [background-repeat:repeat] [background-origin:padding-box] [background-clip:border-box] [background-attachment:scroll] bg-(--paper) rounded-[26px] [box-shadow:rgba(80,62,30,0.6)_0px_26px_50px_-36px,rgba(195,160,102,0.3)_0px_0px_0px_1px_inset] relative text-center"><span className="bd [background:linear-gradient(rgb(216,185,127),rgb(176,138,78))] rounded-[30px] text-[#fffaf0] text-[12.5px] font-bold left-1/2 absolute top-[-13px] whitespace-nowrap">مع دعوة من Lamsa design</span><h3 className="text-[19px]">مع دعوة من Lamsa design</h3><div className="amt font-[family-name:var(--latin)] text-[62px] font-semibold leading-[1.1]"><span className="plus text-(--gold2) text-[0.6em] [vertical-align:0.35em]">+</span><span className="pa">٢٤٩</span><small className="font-[family-name:var(--naskh)] text-[17px] font-medium">جنيه</small></div><div className="text-[14px] opacity-80"><b>سعر إضافة</b> على دعوة من Lamsa design، مش سعر ألبوم لوحده</div><div className="ex bg-none [background-position:0%_0%] [background-size:auto_auto] [background-repeat:repeat] [background-origin:padding-box] [background-clip:border-box] [background-attachment:scroll] bg-[#f6efe2] rounded-[12px] text-(--ink) text-[14px]">مثال: دعوة فاخرة <b>٢٩٩</b> + الألبوم <b>٢٤٩</b> = <b>٥٤٨ جنيه</b></div><ul className="grid text-[15px] gap-[8px] list-none text-right"><li>كل مميزات الألبوم</li><li>الكارت بنفس ألوان دعوتك</li><li>كل حاجة من نفس الحساب</li></ul><a className="b2 items-center bg-none [background-position:0%_0%] [background-size:auto_auto] [background-repeat:repeat] [background-origin:padding-box] [background-clip:border-box] [background-attachment:scroll] bg-(--paper) rounded-[16px] [box-shadow:rgba(148,86,99,0.6)_0px_0px_0px_1.5px_inset] inline-flex text-[16.5px] font-bold gap-[8px] justify-center no-underline w-full" href="https://wa.me/201060692738?text=%D8%B9%D8%A7%D9%8A%D8%B2%D8%A9%20%D8%A3%D8%B6%D9%8A%D9%81%20%D8%A3%D9%84%D8%A8%D9%88%D9%85%20%D8%A7%D9%84%D8%B0%D9%83%D8%B1%D9%8A%D8%A7%D8%AA%20(%D9%A2%D9%A4%D9%A9%20%D8%AC%D9%86%D9%8A%D9%87)%20%D8%B9%D9%84%D9%89%20%D8%AF%D8%B9%D9%88%D8%AA%D9%8A" rel="noopener" target="_blank">ضيفيه على دعوتك · واتساب</a><a className="pl2 block text-[13.5px] text-center underline underline-offset-4" href="/#designs">لسه ما اخترتيش دعوة؟ شوفي التصميمات</a></div>
         </div>
         <p className="pnote text-(--mute) text-[14.5px] max-w-[520px] text-center">الدفع بفودافون كاش، والألبوم بيتفعّل بعد تأكيد التحويل خلال ٢٤ ساعة. وعندك سؤال؟ <a className="no-underline [font-weight:700]" style={{ color: "var(--gold2)" }} href="https://wa.me/201060692738">كلّمينا على واتساب</a></p>
-        <div className="fg-sw items-center flex text-[13px] gap-[6px] justify-center opacity-85">
+        <div className="fg-sw hidden! items-center flex text-[13px] gap-[6px] justify-center opacity-85">
           <span>🌍 الأسعار لـ</span>
           <div>
             
@@ -553,7 +553,7 @@ function ImportedSection7() {
             <p className="text-(--ink) text-[15px]">أيوه طبعًا، أي مناسبة عايزة تجمعي صورها في مكان واحد.</p>
           </details>
           <details className="bg-none [background-position:0%_0%] [background-size:auto_auto] [background-repeat:repeat] [background-origin:padding-box] [background-clip:border-box] [background-attachment:scroll] bg-(--paper) rounded-[16px] [box-shadow:rgba(195,160,102,0.22)_0px_0px_0px_1px_inset]">
-            <summary className="cursor-pointer font-semibold gap-[10px] justify-between list-none">ينفع آخده لو دعوتي مش من فرحتنا؟</summary>
+            <summary className="cursor-pointer font-semibold gap-[10px] justify-between list-none">ينفع آخده لو دعوتي مش من Lamsa design؟</summary>
             <p className="text-(--ink) text-[15px]">أيوه، الألبوم منتج لوحده ويشتغل مع أي فرح.</p>
           </details>
         </div>
