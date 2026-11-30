@@ -10,33 +10,63 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as BirthdayRouteImport } from './routes/birthday'
+import { Route as MemoriesRouteImport } from './routes/memories'
+import { Route as SebouRouteImport } from './routes/sebou'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const BirthdayRoute = BirthdayRouteImport.update({
+  id: '/birthday',
+  path: '/birthday',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const MemoriesRoute = MemoriesRouteImport.update({
+  id: '/memories',
+  path: '/memories',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SebouRoute = SebouRouteImport.update({
+  id: '/sebou',
+  path: '/sebou',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/birthday': typeof BirthdayRoute
+  '/memories': typeof MemoriesRoute
+  '/sebou': typeof SebouRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/birthday': typeof BirthdayRoute
+  '/memories': typeof MemoriesRoute
+  '/sebou': typeof SebouRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/birthday': typeof BirthdayRoute
+  '/memories': typeof MemoriesRoute
+  '/sebou': typeof SebouRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths: '/' | '/birthday' | '/memories' | '/sebou'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to: '/' | '/birthday' | '/memories' | '/sebou'
+  id: '__root__' | '/' | '/birthday' | '/memories' | '/sebou'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  BirthdayRoute: typeof BirthdayRoute
+  MemoriesRoute: typeof MemoriesRoute
+  SebouRoute: typeof SebouRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +78,35 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/birthday': {
+      id: '/birthday'
+      path: '/birthday'
+      fullPath: '/birthday'
+      preLoaderRoute: typeof BirthdayRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/memories': {
+      id: '/memories'
+      path: '/memories'
+      fullPath: '/memories'
+      preLoaderRoute: typeof MemoriesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/sebou': {
+      id: '/sebou'
+      path: '/sebou'
+      fullPath: '/sebou'
+      preLoaderRoute: typeof SebouRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  BirthdayRoute: BirthdayRoute,
+  MemoriesRoute: MemoriesRoute,
+  SebouRoute: SebouRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
