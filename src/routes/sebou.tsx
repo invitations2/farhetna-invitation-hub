@@ -2,7 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import capturedCSS from "../styles/pages/sebou.css?raw";
 
 export const Route = createFileRoute("/sebou")({
-  head: () => ({ meta: [{ title: "دعوات السبوع · Lamsa design" }, { name: "description", content: "دعوة سبوع تفاعلية بلينك واحد: برواز باسم البيبي وختم برجلين صغيرين، وفيها عدّ تنازلي وخريطة وتأكيد حضور. صمميها بنفسك وشوفيها قبل ما تدفعي." }, { property: "og:title", content: "دعوات السبوع من فرحتنا 🍼" }, { property: "og:description", content: "دعوة سبوع تفاعلية بلينك واحد لكل الضيوف." }, { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary_large_image" }] }),
+  head: () => ({ meta: [{ title: "دعوات السبوع · Lamsa design" }, { name: "description", content: "دعوة سبوع تفاعلية بلينك واحد: برواز باسم البيبي وختم برجلين صغيرين، وفيها عدّ تنازلي وخريطة وتأكيد حضور. صمميها بنفسك وشوفيها قبل ما تدفعي." }, { property: "og:title", content: "دعوات السبوع من Lamsa design 🍼" }, { property: "og:description", content: "دعوة سبوع تفاعلية بلينك واحد لكل الضيوف." }, { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary_large_image" }] }),
   staticData: { importedDocument: { html: { "dir": "rtl", "lang": "ar" }, body: {  } } },
   component: Index,
 });
@@ -92,7 +92,7 @@ function Index() {
 function ImportedSectionSebouInvitations() {
   return (
     <section className="hero text-center">
-      <div className="k bg-none [background-position:0%_0%] [background-size:auto_auto] [background-repeat:repeat] [background-origin:padding-box] [background-clip:border-box] [background-attachment:scroll] bg-white rounded-[99px] [box-shadow:rgba(120,60,90,0.6)_0px_6px_18px_-12px] text-(--pink) inline-block text-[13px] tracking-[0.06em]">🍼 جديد في فرحتنا</div>
+      <div className="k bg-none [background-position:0%_0%] [background-size:auto_auto] [background-repeat:repeat] [background-origin:padding-box] [background-clip:border-box] [background-attachment:scroll] bg-white rounded-[99px] [box-shadow:rgba(120,60,90,0.6)_0px_6px_18px_-12px] text-(--pink) inline-block text-[13px] tracking-[0.06em]">🍼 جديد في Lamsa design</div>
       <h1 className="text-(--ink) text-[clamp(40px,11vw,64px)] leading-[1.2]">
         <b className="t-ar [font-weight:inherit]">دعوات <span className="text-(--pink)">السبوع</span></b>
         <b className="t-en hidden [font-weight:inherit]">Sebou <span className="text-(--pink)">Invitations</span></b>

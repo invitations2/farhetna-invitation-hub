@@ -1640,7 +1640,7 @@ html{scroll-padding-bottom:150px}
       <label for="ipayName">اسم صاحب الحساب</label><input id="ipayName" placeholder="مثلًا: ليلى أحمد">
       <label for="ipayLink">لينك الدفع من تطبيق إنستاباي <small style="color:#8a6b6f;font-weight:400">(اختياري — بيتعمل منه QR)</small></label>
       <input id="ipayLink" placeholder="https://ipn.eg/S/..." inputmode="url" dir="ltr">
-      <p style="font-size:13px;color:#8a6b6f;margin-top:6px">💡 الهدايا بتروح لحسابكم مباشرةً، وفرحتنا ملهاش علاقة بيها.</p>
+      <p style="font-size:13px;color:#8a6b6f;margin-top:6px">💡 الهدايا بتروح لحسابكم مباشرةً، و Lamsa design ملهاش علاقة بيها.</p>
     </div>
     <div id="iltExtra" hidden>
       <label for="witnesses">الشهود <small style="color:#8a6b6f;font-weight:400">(اختياري — سطر لكل شاهد)</small></label>
@@ -2343,7 +2343,7 @@ html{scroll-padding-bottom:150px}
         <div class="stp"><i>٤</i> رقم موبايلك (علشان لو احتجنا نكلمك)</div>
         <input id="phoneIn" type="tel" inputmode="tel" placeholder="01xxxxxxxxx" dir="ltr" style="text-align:right">
       </div>
-      <button type="button" class="havecode" id="haveCode">معاكي كود تفعيل من فرحتنا؟</button>
+      <button type="button" class="havecode" id="haveCode">معاكي كود تفعيل من Lamsa design؟</button>
     </div>
     <div id="codeBox" hidden>
       <label for="codeIn">كود التفعيل</label>
@@ -2373,7 +2373,7 @@ html{scroll-padding-bottom:150px}
 
 <div class="mdl" id="authMdl" role="dialog" aria-modal="true"><div class="box">
   <button class="x" data-close>×</button>
-  <h3>أهلاً بيكي في فرحتنا 🤍</h3>
+  <h3>أهلاً بيكي في Lamsa design 🤍</h3>
   <p class="sub" id="authSub">سجّلي دخول عشان دعوتك تتحفظ في حسابك وتقدري ترجعيلها في أي وقت</p>
   <div class="tabs2"><button id="tabUp" aria-pressed="true">حساب جديد</button><button id="tabIn" aria-pressed="false">عندي حساب</button></div>
   <div id="upBox">
@@ -3641,7 +3641,7 @@ function showDone(slug,code,orderNo){
   $("finalLink").textContent=link;
   $("shareFinal").href=`https://wa.me/?text=${encodeURIComponent(`يسعدنا دعوتكم لـ${o.kind||"فرحنا"} 🤍\n${link}`)}`;
   $("privCode").textContent=code;
-  $("privWa").href=`https://wa.me/?text=${encodeURIComponent(`🔒 كود تعديل دعوتي من فرحتنا (متبعتهوش لحد):\n${code}\n\nللتعديل:\n${CFG.site}studio.html#e=${code}\n\nلينك الدعوة للضيوف:\n${link}`)}`;
+  $("privWa").href=`https://wa.me/?text=${encodeURIComponent(`🔒 كود تعديل دعوتي من Lamsa design (متبعتهوش لحد):\n${code}\n\nللتعديل:\n${CFG.site}studio.html#e=${code}\n\nلينك الدعوة للضيوف:\n${link}`)}`;
   $("orderNo").hidden=!orderNo;$("pendNote").hidden=!orderNo;if(orderNo)$("orderNo").innerHTML=`رقم طلبك: <b>F-${orderNo}</b>`;
   $("getForm").hidden=true;$("getDone").hidden=false;}
 $("saveBtn").onclick=async()=>{
