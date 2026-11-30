@@ -13,6 +13,16 @@ import { Route as IndexRouteImport } from './routes/index'
 import { Route as BirthdayRouteImport } from './routes/birthday'
 import { Route as MemoriesRouteImport } from './routes/memories'
 import { Route as SebouRouteImport } from './routes/sebou'
+import { Route as AzureLakeIndexhtml216d7250c594bbb6RouteImport } from './routes/azure-lake_.indexhtml-216d7250c594bbb6'
+import { Route as BlushSwanIndexhtml3b4a39d162d5f737RouteImport } from './routes/blush-swan_.indexhtml-3b4a39d162d5f737'
+import { Route as EnchantedPalaceIndexhtml5d240d02f9e9a49eRouteImport } from './routes/enchanted-palace_.indexhtml-5d240d02f9e9a49e'
+import { Route as GoldenCallaIndexhtml25d10ddb119d9edfRouteImport } from './routes/golden-calla_.indexhtml-25d10ddb119d9edf'
+import { Route as IvoryLanternIndexhtml3f8d42269d3871d3RouteImport } from './routes/ivory-lantern_.indexhtml-3f8d42269d3871d3'
+import { Route as OliveGroveIndexhtml3e4abbc796634eb3RouteImport } from './routes/olive-grove_.indexhtml-3e4abbc796634eb3'
+import { Route as PalaceGateIndexhtml4494c5b2ab2c703aRouteImport } from './routes/palace-gate_.indexhtml-4494c5b2ab2c703a'
+import { Route as RoseVeilIndexhtmlE50f39b447be7167RouteImport } from './routes/rose-veil_.indexhtml-e50f39b447be7167'
+import { Route as SunsetDoorsIndexhtml70e6c84232445fa4RouteImport } from './routes/sunset-doors_.indexhtml-70e6c84232445fa4'
+import { Route as SwanPalaceIndexhtml53facae122ca34fbRouteImport } from './routes/swan-palace_.indexhtml-53facae122ca34fb'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -34,18 +44,98 @@ const SebouRoute = SebouRouteImport.update({
   path: '/sebou',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AzureLakeIndexhtml216d7250c594bbb6Route =
+  AzureLakeIndexhtml216d7250c594bbb6RouteImport.update({
+    id: '/azure-lake_/indexhtml-216d7250c594bbb6',
+    path: '/azure-lake/indexhtml-216d7250c594bbb6',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const BlushSwanIndexhtml3b4a39d162d5f737Route =
+  BlushSwanIndexhtml3b4a39d162d5f737RouteImport.update({
+    id: '/blush-swan_/indexhtml-3b4a39d162d5f737',
+    path: '/blush-swan/indexhtml-3b4a39d162d5f737',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const EnchantedPalaceIndexhtml5d240d02f9e9a49eRoute =
+  EnchantedPalaceIndexhtml5d240d02f9e9a49eRouteImport.update({
+    id: '/enchanted-palace_/indexhtml-5d240d02f9e9a49e',
+    path: '/enchanted-palace/indexhtml-5d240d02f9e9a49e',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const GoldenCallaIndexhtml25d10ddb119d9edfRoute =
+  GoldenCallaIndexhtml25d10ddb119d9edfRouteImport.update({
+    id: '/golden-calla_/indexhtml-25d10ddb119d9edf',
+    path: '/golden-calla/indexhtml-25d10ddb119d9edf',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const IvoryLanternIndexhtml3f8d42269d3871d3Route =
+  IvoryLanternIndexhtml3f8d42269d3871d3RouteImport.update({
+    id: '/ivory-lantern_/indexhtml-3f8d42269d3871d3',
+    path: '/ivory-lantern/indexhtml-3f8d42269d3871d3',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const OliveGroveIndexhtml3e4abbc796634eb3Route =
+  OliveGroveIndexhtml3e4abbc796634eb3RouteImport.update({
+    id: '/olive-grove_/indexhtml-3e4abbc796634eb3',
+    path: '/olive-grove/indexhtml-3e4abbc796634eb3',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const PalaceGateIndexhtml4494c5b2ab2c703aRoute =
+  PalaceGateIndexhtml4494c5b2ab2c703aRouteImport.update({
+    id: '/palace-gate_/indexhtml-4494c5b2ab2c703a',
+    path: '/palace-gate/indexhtml-4494c5b2ab2c703a',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const RoseVeilIndexhtmlE50f39b447be7167Route =
+  RoseVeilIndexhtmlE50f39b447be7167RouteImport.update({
+    id: '/rose-veil_/indexhtml-e50f39b447be7167',
+    path: '/rose-veil/indexhtml-e50f39b447be7167',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const SunsetDoorsIndexhtml70e6c84232445fa4Route =
+  SunsetDoorsIndexhtml70e6c84232445fa4RouteImport.update({
+    id: '/sunset-doors_/indexhtml-70e6c84232445fa4',
+    path: '/sunset-doors/indexhtml-70e6c84232445fa4',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const SwanPalaceIndexhtml53facae122ca34fbRoute =
+  SwanPalaceIndexhtml53facae122ca34fbRouteImport.update({
+    id: '/swan-palace_/indexhtml-53facae122ca34fb',
+    path: '/swan-palace/indexhtml-53facae122ca34fb',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/birthday': typeof BirthdayRoute
   '/memories': typeof MemoriesRoute
   '/sebou': typeof SebouRoute
+  '/azure-lake/indexhtml-216d7250c594bbb6': typeof AzureLakeIndexhtml216d7250c594bbb6Route
+  '/blush-swan/indexhtml-3b4a39d162d5f737': typeof BlushSwanIndexhtml3b4a39d162d5f737Route
+  '/enchanted-palace/indexhtml-5d240d02f9e9a49e': typeof EnchantedPalaceIndexhtml5d240d02f9e9a49eRoute
+  '/golden-calla/indexhtml-25d10ddb119d9edf': typeof GoldenCallaIndexhtml25d10ddb119d9edfRoute
+  '/ivory-lantern/indexhtml-3f8d42269d3871d3': typeof IvoryLanternIndexhtml3f8d42269d3871d3Route
+  '/olive-grove/indexhtml-3e4abbc796634eb3': typeof OliveGroveIndexhtml3e4abbc796634eb3Route
+  '/palace-gate/indexhtml-4494c5b2ab2c703a': typeof PalaceGateIndexhtml4494c5b2ab2c703aRoute
+  '/rose-veil/indexhtml-e50f39b447be7167': typeof RoseVeilIndexhtmlE50f39b447be7167Route
+  '/sunset-doors/indexhtml-70e6c84232445fa4': typeof SunsetDoorsIndexhtml70e6c84232445fa4Route
+  '/swan-palace/indexhtml-53facae122ca34fb': typeof SwanPalaceIndexhtml53facae122ca34fbRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/birthday': typeof BirthdayRoute
   '/memories': typeof MemoriesRoute
   '/sebou': typeof SebouRoute
+  '/azure-lake/indexhtml-216d7250c594bbb6': typeof AzureLakeIndexhtml216d7250c594bbb6Route
+  '/blush-swan/indexhtml-3b4a39d162d5f737': typeof BlushSwanIndexhtml3b4a39d162d5f737Route
+  '/enchanted-palace/indexhtml-5d240d02f9e9a49e': typeof EnchantedPalaceIndexhtml5d240d02f9e9a49eRoute
+  '/golden-calla/indexhtml-25d10ddb119d9edf': typeof GoldenCallaIndexhtml25d10ddb119d9edfRoute
+  '/ivory-lantern/indexhtml-3f8d42269d3871d3': typeof IvoryLanternIndexhtml3f8d42269d3871d3Route
+  '/olive-grove/indexhtml-3e4abbc796634eb3': typeof OliveGroveIndexhtml3e4abbc796634eb3Route
+  '/palace-gate/indexhtml-4494c5b2ab2c703a': typeof PalaceGateIndexhtml4494c5b2ab2c703aRoute
+  '/rose-veil/indexhtml-e50f39b447be7167': typeof RoseVeilIndexhtmlE50f39b447be7167Route
+  '/sunset-doors/indexhtml-70e6c84232445fa4': typeof SunsetDoorsIndexhtml70e6c84232445fa4Route
+  '/swan-palace/indexhtml-53facae122ca34fb': typeof SwanPalaceIndexhtml53facae122ca34fbRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
@@ -53,13 +143,66 @@ export interface FileRoutesById {
   '/birthday': typeof BirthdayRoute
   '/memories': typeof MemoriesRoute
   '/sebou': typeof SebouRoute
+  '/azure-lake_/indexhtml-216d7250c594bbb6': typeof AzureLakeIndexhtml216d7250c594bbb6Route
+  '/blush-swan_/indexhtml-3b4a39d162d5f737': typeof BlushSwanIndexhtml3b4a39d162d5f737Route
+  '/enchanted-palace_/indexhtml-5d240d02f9e9a49e': typeof EnchantedPalaceIndexhtml5d240d02f9e9a49eRoute
+  '/golden-calla_/indexhtml-25d10ddb119d9edf': typeof GoldenCallaIndexhtml25d10ddb119d9edfRoute
+  '/ivory-lantern_/indexhtml-3f8d42269d3871d3': typeof IvoryLanternIndexhtml3f8d42269d3871d3Route
+  '/olive-grove_/indexhtml-3e4abbc796634eb3': typeof OliveGroveIndexhtml3e4abbc796634eb3Route
+  '/palace-gate_/indexhtml-4494c5b2ab2c703a': typeof PalaceGateIndexhtml4494c5b2ab2c703aRoute
+  '/rose-veil_/indexhtml-e50f39b447be7167': typeof RoseVeilIndexhtmlE50f39b447be7167Route
+  '/sunset-doors_/indexhtml-70e6c84232445fa4': typeof SunsetDoorsIndexhtml70e6c84232445fa4Route
+  '/swan-palace_/indexhtml-53facae122ca34fb': typeof SwanPalaceIndexhtml53facae122ca34fbRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/birthday' | '/memories' | '/sebou'
+  fullPaths:
+    | '/'
+    | '/birthday'
+    | '/memories'
+    | '/sebou'
+    | '/azure-lake/indexhtml-216d7250c594bbb6'
+    | '/blush-swan/indexhtml-3b4a39d162d5f737'
+    | '/enchanted-palace/indexhtml-5d240d02f9e9a49e'
+    | '/golden-calla/indexhtml-25d10ddb119d9edf'
+    | '/ivory-lantern/indexhtml-3f8d42269d3871d3'
+    | '/olive-grove/indexhtml-3e4abbc796634eb3'
+    | '/palace-gate/indexhtml-4494c5b2ab2c703a'
+    | '/rose-veil/indexhtml-e50f39b447be7167'
+    | '/sunset-doors/indexhtml-70e6c84232445fa4'
+    | '/swan-palace/indexhtml-53facae122ca34fb'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/birthday' | '/memories' | '/sebou'
-  id: '__root__' | '/' | '/birthday' | '/memories' | '/sebou'
+  to:
+    | '/'
+    | '/birthday'
+    | '/memories'
+    | '/sebou'
+    | '/azure-lake/indexhtml-216d7250c594bbb6'
+    | '/blush-swan/indexhtml-3b4a39d162d5f737'
+    | '/enchanted-palace/indexhtml-5d240d02f9e9a49e'
+    | '/golden-calla/indexhtml-25d10ddb119d9edf'
+    | '/ivory-lantern/indexhtml-3f8d42269d3871d3'
+    | '/olive-grove/indexhtml-3e4abbc796634eb3'
+    | '/palace-gate/indexhtml-4494c5b2ab2c703a'
+    | '/rose-veil/indexhtml-e50f39b447be7167'
+    | '/sunset-doors/indexhtml-70e6c84232445fa4'
+    | '/swan-palace/indexhtml-53facae122ca34fb'
+  id:
+    | '__root__'
+    | '/'
+    | '/birthday'
+    | '/memories'
+    | '/sebou'
+    | '/azure-lake_/indexhtml-216d7250c594bbb6'
+    | '/blush-swan_/indexhtml-3b4a39d162d5f737'
+    | '/enchanted-palace_/indexhtml-5d240d02f9e9a49e'
+    | '/golden-calla_/indexhtml-25d10ddb119d9edf'
+    | '/ivory-lantern_/indexhtml-3f8d42269d3871d3'
+    | '/olive-grove_/indexhtml-3e4abbc796634eb3'
+    | '/palace-gate_/indexhtml-4494c5b2ab2c703a'
+    | '/rose-veil_/indexhtml-e50f39b447be7167'
+    | '/sunset-doors_/indexhtml-70e6c84232445fa4'
+    | '/swan-palace_/indexhtml-53facae122ca34fb'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -67,6 +210,16 @@ export interface RootRouteChildren {
   BirthdayRoute: typeof BirthdayRoute
   MemoriesRoute: typeof MemoriesRoute
   SebouRoute: typeof SebouRoute
+  AzureLakeIndexhtml216d7250c594bbb6Route: typeof AzureLakeIndexhtml216d7250c594bbb6Route
+  BlushSwanIndexhtml3b4a39d162d5f737Route: typeof BlushSwanIndexhtml3b4a39d162d5f737Route
+  EnchantedPalaceIndexhtml5d240d02f9e9a49eRoute: typeof EnchantedPalaceIndexhtml5d240d02f9e9a49eRoute
+  GoldenCallaIndexhtml25d10ddb119d9edfRoute: typeof GoldenCallaIndexhtml25d10ddb119d9edfRoute
+  IvoryLanternIndexhtml3f8d42269d3871d3Route: typeof IvoryLanternIndexhtml3f8d42269d3871d3Route
+  OliveGroveIndexhtml3e4abbc796634eb3Route: typeof OliveGroveIndexhtml3e4abbc796634eb3Route
+  PalaceGateIndexhtml4494c5b2ab2c703aRoute: typeof PalaceGateIndexhtml4494c5b2ab2c703aRoute
+  RoseVeilIndexhtmlE50f39b447be7167Route: typeof RoseVeilIndexhtmlE50f39b447be7167Route
+  SunsetDoorsIndexhtml70e6c84232445fa4Route: typeof SunsetDoorsIndexhtml70e6c84232445fa4Route
+  SwanPalaceIndexhtml53facae122ca34fbRoute: typeof SwanPalaceIndexhtml53facae122ca34fbRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -99,6 +252,76 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof SebouRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/azure-lake_/indexhtml-216d7250c594bbb6': {
+      id: '/azure-lake_/indexhtml-216d7250c594bbb6'
+      path: '/azure-lake/indexhtml-216d7250c594bbb6'
+      fullPath: '/azure-lake/indexhtml-216d7250c594bbb6'
+      preLoaderRoute: typeof AzureLakeIndexhtml216d7250c594bbb6RouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/blush-swan_/indexhtml-3b4a39d162d5f737': {
+      id: '/blush-swan_/indexhtml-3b4a39d162d5f737'
+      path: '/blush-swan/indexhtml-3b4a39d162d5f737'
+      fullPath: '/blush-swan/indexhtml-3b4a39d162d5f737'
+      preLoaderRoute: typeof BlushSwanIndexhtml3b4a39d162d5f737RouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/enchanted-palace_/indexhtml-5d240d02f9e9a49e': {
+      id: '/enchanted-palace_/indexhtml-5d240d02f9e9a49e'
+      path: '/enchanted-palace/indexhtml-5d240d02f9e9a49e'
+      fullPath: '/enchanted-palace/indexhtml-5d240d02f9e9a49e'
+      preLoaderRoute: typeof EnchantedPalaceIndexhtml5d240d02f9e9a49eRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/golden-calla_/indexhtml-25d10ddb119d9edf': {
+      id: '/golden-calla_/indexhtml-25d10ddb119d9edf'
+      path: '/golden-calla/indexhtml-25d10ddb119d9edf'
+      fullPath: '/golden-calla/indexhtml-25d10ddb119d9edf'
+      preLoaderRoute: typeof GoldenCallaIndexhtml25d10ddb119d9edfRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/ivory-lantern_/indexhtml-3f8d42269d3871d3': {
+      id: '/ivory-lantern_/indexhtml-3f8d42269d3871d3'
+      path: '/ivory-lantern/indexhtml-3f8d42269d3871d3'
+      fullPath: '/ivory-lantern/indexhtml-3f8d42269d3871d3'
+      preLoaderRoute: typeof IvoryLanternIndexhtml3f8d42269d3871d3RouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/olive-grove_/indexhtml-3e4abbc796634eb3': {
+      id: '/olive-grove_/indexhtml-3e4abbc796634eb3'
+      path: '/olive-grove/indexhtml-3e4abbc796634eb3'
+      fullPath: '/olive-grove/indexhtml-3e4abbc796634eb3'
+      preLoaderRoute: typeof OliveGroveIndexhtml3e4abbc796634eb3RouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/palace-gate_/indexhtml-4494c5b2ab2c703a': {
+      id: '/palace-gate_/indexhtml-4494c5b2ab2c703a'
+      path: '/palace-gate/indexhtml-4494c5b2ab2c703a'
+      fullPath: '/palace-gate/indexhtml-4494c5b2ab2c703a'
+      preLoaderRoute: typeof PalaceGateIndexhtml4494c5b2ab2c703aRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/rose-veil_/indexhtml-e50f39b447be7167': {
+      id: '/rose-veil_/indexhtml-e50f39b447be7167'
+      path: '/rose-veil/indexhtml-e50f39b447be7167'
+      fullPath: '/rose-veil/indexhtml-e50f39b447be7167'
+      preLoaderRoute: typeof RoseVeilIndexhtmlE50f39b447be7167RouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/sunset-doors_/indexhtml-70e6c84232445fa4': {
+      id: '/sunset-doors_/indexhtml-70e6c84232445fa4'
+      path: '/sunset-doors/indexhtml-70e6c84232445fa4'
+      fullPath: '/sunset-doors/indexhtml-70e6c84232445fa4'
+      preLoaderRoute: typeof SunsetDoorsIndexhtml70e6c84232445fa4RouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/swan-palace_/indexhtml-53facae122ca34fb': {
+      id: '/swan-palace_/indexhtml-53facae122ca34fb'
+      path: '/swan-palace/indexhtml-53facae122ca34fb'
+      fullPath: '/swan-palace/indexhtml-53facae122ca34fb'
+      preLoaderRoute: typeof SwanPalaceIndexhtml53facae122ca34fbRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
@@ -107,6 +330,26 @@ const rootRouteChildren: RootRouteChildren = {
   BirthdayRoute: BirthdayRoute,
   MemoriesRoute: MemoriesRoute,
   SebouRoute: SebouRoute,
+  AzureLakeIndexhtml216d7250c594bbb6Route:
+    AzureLakeIndexhtml216d7250c594bbb6Route,
+  BlushSwanIndexhtml3b4a39d162d5f737Route:
+    BlushSwanIndexhtml3b4a39d162d5f737Route,
+  EnchantedPalaceIndexhtml5d240d02f9e9a49eRoute:
+    EnchantedPalaceIndexhtml5d240d02f9e9a49eRoute,
+  GoldenCallaIndexhtml25d10ddb119d9edfRoute:
+    GoldenCallaIndexhtml25d10ddb119d9edfRoute,
+  IvoryLanternIndexhtml3f8d42269d3871d3Route:
+    IvoryLanternIndexhtml3f8d42269d3871d3Route,
+  OliveGroveIndexhtml3e4abbc796634eb3Route:
+    OliveGroveIndexhtml3e4abbc796634eb3Route,
+  PalaceGateIndexhtml4494c5b2ab2c703aRoute:
+    PalaceGateIndexhtml4494c5b2ab2c703aRoute,
+  RoseVeilIndexhtmlE50f39b447be7167Route:
+    RoseVeilIndexhtmlE50f39b447be7167Route,
+  SunsetDoorsIndexhtml70e6c84232445fa4Route:
+    SunsetDoorsIndexhtml70e6c84232445fa4Route,
+  SwanPalaceIndexhtml53facae122ca34fbRoute:
+    SwanPalaceIndexhtml53facae122ca34fbRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
