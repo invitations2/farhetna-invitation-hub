@@ -163,7 +163,7 @@ function Index() {
           </div>
         </div>
       </div>
-      <a className="items-center bg-none [background-position:0%_0%] [background-size:auto_auto] [background-repeat:repeat] [background-origin:padding-box] [background-clip:border-box] [background-attachment:scroll] bg-[#fbf6f0eb] rounded-[999px] bottom-[calc(16px_+_env(safe-area-inset-bottom))] [box-shadow:rgba(0,0,0,0.35)_0px_6px_16px_-6px,rgba(85,104,74,0.25)_0px_0px_0px_1px_inset] text-[#3c4733] flex gap-[4px] h-[38px] left-[66px] fixed no-underline z-2147483000 [backdrop-filter:blur(6px)] [direction:rtl]" style={{ transform: "translateY(0px)", opacity: "1" }} aria-label="رجوع للتصاميم" href="/indexhtml-213456c5dc963e03#designs" id="fhBack">
+      <a className="items-center bg-none [background-position:0%_0%] [background-size:auto_auto] [background-repeat:repeat] [background-origin:padding-box] [background-clip:border-box] [background-attachment:scroll] bg-[#fbf6f0eb] rounded-[999px] bottom-[calc(16px_+_env(safe-area-inset-bottom))] [box-shadow:rgba(0,0,0,0.35)_0px_6px_16px_-6px,rgba(85,104,74,0.25)_0px_0px_0px_1px_inset] text-[#3c4733] flex gap-[4px] h-[38px] left-[66px] fixed no-underline z-2147483000 [backdrop-filter:blur(6px)] [direction:rtl]" style={{ transform: "translateY(0px)", opacity: "1" }} aria-label="رجوع للتصاميم" href="/#designs" id="fhBack">
         <svg className="fill-none h-[16px] stroke-current w-[16px] [stroke-linecap:round] [stroke-linejoin:round] [stroke-width:2]" viewBox="0 0 24 24" aria-hidden="true">
           <path d="M9 5l7 7-7 7" />
         </svg>
