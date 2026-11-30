@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Imported site (farhetnainvite.com)
+
+- Each imported page stays in its own file under `src/routes/` with its styles in `src/styles/pages/<page>.css`; do not split pages into component files. Why: the importer and later page imports rely on that layout.
+- Interactive states (menu, popup, accordion, filters) are React state in the route file, applied as classes or inline styles. Why: the import bakes the captured state into utility classes, so the source site's `.on`/`.open` CSS rules alone no longer switch them.
+- Same-site links keep the source path (`/studio.html`, `/<design>/index.html`) even when that page is not imported yet. Why: they start working as soon as the page is imported, and never send visitors to the original site.
