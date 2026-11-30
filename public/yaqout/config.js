@@ -1,4 +1,4 @@
-/* فرحتنا · «صندوق الياقوت» — every detail of the invitation lives here.
+/* Lamsa design · «صندوق الياقوت» — every detail of the invitation lives here.
    (On real invitations the studio fills these in; this file is the demo / fallback.) */
 window.FARHETNA_CONFIG={
   groom:"أحمد", bride:"فاطمة",

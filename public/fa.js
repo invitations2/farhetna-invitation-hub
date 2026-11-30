@@ -1,4 +1,4 @@
-/* فرحتنا · marketing events (Meta Pixel ready — OFF until a real Pixel ID is set)
+/* Lamsa design · marketing events (Meta Pixel ready — OFF until a real Pixel ID is set)
    - Put the real Pixel ID in FARHETNA_PIXEL_ID below. Leave it empty and nothing loads or is sent.
    - The pixel only loads after the visitor accepts the cookie notice.
    - Purchases are NOT sent from the browser: payments are confirmed manually (InstaPay review),

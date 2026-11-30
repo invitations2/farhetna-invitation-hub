@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#f7f1e8">
 <meta name="robots" content="noindex">
-<title>ألبوم الذكريات · فرحتنا</title>
+<title>ألبوم الذكريات · Lamsa design</title>
 <meta property="og:title" content="شاركونا صوركم من الفرح 📸">
-<meta property="og:description" content="ألبوم ذكريات الفرح من فرحتنا — ارفعوا صوركم وفيديوهاتكم في ثواني.">
+<meta property="og:description" content="ألبوم ذكريات الفرح من Lamsa design — ارفعوا صوركم وفيديوهاتكم في ثواني.">
 <meta property="og:image" content="https://farhetnainvite.com/og.jpg">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -316,7 +316,7 @@ function fmtDate(d){if(!d)return"";try{const x=new Date(d+"T12:00:00");if(isNaN(
 const ini=s=>{const m=(s||"").trim().match(/[A-Za-z]/);return m?m[0].toUpperCase():""};
 
 function paint(a){
-  A=a;document.title=`ألبوم ${a.groom} و${a.bride} · فرحتنا`;
+  A=a;document.title=`ألبوم ${a.groom} و${a.bride} · Lamsa design`;
   $("names").innerHTML="";const n1=document.createTextNode(a.groom||""),amp=document.createElement("span"),n2=document.createTextNode(a.bride||"");
   amp.className="amp";amp.textContent="&";$("names").append(n1,amp,n2);
   const m=(ini(a.groomEn)&&ini(a.brideEn))?ini(a.groomEn)+"&"+ini(a.brideEn):"♡";$("mono").textContent=m;

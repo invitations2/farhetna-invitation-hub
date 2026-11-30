@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#3e0610">
-<title>Burgundy Bloom · Interactive · فرحتنا (معاينة)</title>
+<title>Burgundy Bloom · Interactive · Lamsa design (معاينة)</title>
 <link rel="preload" as="image" href="img/top.webp?v=4">
 <link rel="preload" as="image" href="img/bot.webp?v=4">
 <link rel="preload" as="image" href="img/seal.webp">
@@ -570,7 +570,7 @@ let li=0;function openLb(i){li=(i+P.length)%P.length;$("lbI").src=P[li];$("lbC")
 $("lbX").onclick=()=>$("lb").classList.remove("on");$("lbP").onclick=()=>openLb(li-1);$("lbN").onclick=()=>openLb(li+1);
 (()=>{let sx=0;$("lb").addEventListener("touchstart",e=>sx=e.touches[0].clientX,{passive:true});$("lb").addEventListener("touchend",e=>{const d=e.changedTouches[0].clientX-sx;if(Math.abs(d)>50)openLb(li+(d<0?1:-1))},{passive:true})})();
 
-/* rsvp (preview: saved on this phone only — the real version saves to Farhetna's database) */
+/* rsvp (preview: saved on this phone only — the real version saves to Lamsa design's database) */
 let yes=true,cnt=1;const rcv=$("rcv");
 const RK="bb_rsvp_"+D.date+D.groom;
 function setN(){$("fN").textContent=num(cnt)}

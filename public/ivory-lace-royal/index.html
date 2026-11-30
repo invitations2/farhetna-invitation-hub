@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#efe2d6">
-<title>Ivory Lace Royal · فرحتنا (معاينة)</title>
+<title>Ivory Lace Royal · Lamsa design (معاينة)</title>
 <link rel="preload" as="image" href="img/door-l.webp">
 <link rel="preload" as="image" href="img/door-r.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -407,7 +407,7 @@ const D={
   look:{env:"ivory"}
 };
 
-/* ===== data from the Farhetna studio (preview) ===== */
+/* ===== data from the Lamsa design studio (preview) ===== */
 (()=>{try{const L=window.farhetnaData&&farhetnaData("ilr");if(L){Object.assign(D,L);const au=document.querySelector("audio");if(au&&D.music){if(D.music==="none")au.removeAttribute("src");else au.src=D.music}return}if(!/[?&]demo=1/.test(location.search))return;const x=JSON.parse(localStorage.getItem("farhetna_demo")||"null");if(!x)return;
   Object.keys(x).forEach(k=>{const v=x[k];if(v===""||v==null||(Array.isArray(v)&&!v.length))return;D[k]=v});
   if(D.music){const au=document.getElementById("aud");if(D.music==="none")au.removeAttribute("src");else au.src=D.music}
