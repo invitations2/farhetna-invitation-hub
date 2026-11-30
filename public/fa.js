@@ -5,7 +5,7 @@
      so a Purchase must only be recorded after an admin verifies the payment. */
 (function(){
 "use strict";
-var FARHETNA_PIXEL_ID="1645602507052286";          // ← e.g. "123456789012345" (from Meta Events Manager). Empty = disabled.
+var FARHETNA_PIXEL_ID="";          // ← e.g. "123456789012345" (from Meta Events Manager). Empty = disabled.
 var KEY="farhetna_consent",consent=null;try{consent=localStorage.getItem(KEY)}catch(e){}
 /* where did this visitor come from? remembered 30 days, an ad visit wins over a plain one */
 var SKEY="farhetna_src",DAY=864e5;
