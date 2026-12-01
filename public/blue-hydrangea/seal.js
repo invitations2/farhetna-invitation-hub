@@ -1,4 +1,4 @@
-/* Lamsa design wax-seal renderer: one function draws a realistic embossed wax seal
+/* Roza wax-seal renderer: one function draws a realistic embossed wax seal
    (any motif, any colour) onto a canvas, using a height-map + lighting.  */
 (function(){
 const TAU=Math.PI*2;

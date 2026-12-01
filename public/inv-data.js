@@ -1,4 +1,4 @@
-/* Lamsa design · bridge between the studio and the Signature designs.
+/* Roza · bridge between the studio and the Signature designs.
    A design page calls farhetnaData("<key>") right after its demo data; it returns the couple's
    real details (from the studio) mapped to that design's fields, or null for the public demo. */
 (function(){
@@ -151,16 +151,16 @@ window.farhetnaRsvp=function(r){
 /* the "demo" ribbon is only for the public demo */
 if(mode){document.addEventListener("DOMContentLoaded",function(){
   document.querySelectorAll("#demoFlag,.demo,.demo-flag").forEach(function(e){if(mode==="preview")e.textContent="معاينة";else e.remove()})});}
-/* credit for guests: every real invitation ends with a small link back to Lamsa design (tracked as "from an invitation") */
+/* credit for guests: every real invitation ends with a small link back to Roza (tracked as "from an invitation") */
 (function(){
   if(mode!=="live"&&mode!=="preview")return;   /* the bride sees it in her preview too, exactly as guests will */
-  var U="https://farhetnainvite.com/?utm_source=invite&utm_medium=guest";
+  var U="/?utm_source=invite&utm_medium=guest";
   function put(){
     var ex=document.querySelectorAll('a[href^="https://farhetna-invite.github.io"],a[href^="https://farhetnainvite.com"]'),n=0;
     for(var i=0;i<ex.length;i++){var h=ex[i].getAttribute("href");if(/^https:\/\/(farhetna-invite\.github\.io|farhetnainvite\.com)\/?$/.test(h)){ex[i].href=U;ex[i].target="_blank";ex[i].rel="noopener";n++;}}
     if(n||document.getElementById("fhCredit"))return;
     var d=document.createElement("div");d.id="fhCredit";
-    d.innerHTML='<a href="'+U+'" target="_blank" rel="noopener">💌 صمّمي دعوتك مع Lamsa design</a>';
+    d.innerHTML='<a href="'+U+'" target="_blank" rel="noopener">💌 صمّمي دعوتك مع رُوزا</a>';
     /* designs that move screen by screen: the credit sits at the bottom of their last screen */
     var LAST={"blushing-garden":'section.page[data-k="thanks"]',"burgundy-bloom":"#s-thanks","pearl-silk":"#s-thanks","unwritten-story":"#s8"};
     var dir=(location.pathname.match(/\/([a-z-]+)\/(?:index\.html)?$/)||[])[1],sel=LAST[dir],host=sel&&document.querySelector(sel);
@@ -201,9 +201,9 @@ if(mode){document.addEventListener("DOMContentLoaded",function(){
   if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",add);else add();
 })();
 })();
-/* Lamsa design chrome (demo badge, back button, credit) follows the invitation's own language */
+/* Roza chrome (demo badge, back button, credit) follows the invitation's own language */
 (function(){
-  var T={"تجربة":"Demo","معاينة":"Preview","التصاميم":"Designs","💌 صمّمي دعوتك مع Lamsa design":"💌 Design yours with Lamsa design"},R={};
+  var T={"تجربة":"Demo","معاينة":"Preview","التصاميم":"Designs","💌 صمّمي دعوتك مع رُوزا":"💌 Design yours with Roza"},R={};
   for(var k in T)R[T[k]]=k;
   function run(){
     var en=document.documentElement.lang==="en",M=en?T:R;
@@ -215,7 +215,7 @@ if(mode){document.addEventListener("DOMContentLoaded",function(){
   if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",go);else go();
 })();
 
-/* «اعمل دعوتك مع Lamsa design» — a small, quiet line at the very end of real guest links only
+/* «اعمل دعوتك مع رُوزا» — a small, quiet line at the very end of real guest links only
    (not in the studio preview, not in the public demos). It sits on its own little card so it reads on light and dark designs. */
 (function(){
   if(window.farhetnaMode!=="live")return;
@@ -223,7 +223,7 @@ if(mode){document.addEventListener("DOMContentLoaded",function(){
   var key=(location.pathname.split("/").filter(Boolean)[0]||"invite");
   function el(){
     var en=(document.documentElement.lang||"").slice(0,2)==="en";
-    var wa="https://wa.me/201060692738?text="+encodeURIComponent(en?"Hello Lamsa design 🤍 I saw one of your invitations and I'd like one like it":"أهلًا Lamsa design 🤍 شفت دعوة من تصميمكم وعايز أعمل دعوة زيها");
+    var wa="https://wa.me/201060692738?text="+encodeURIComponent(en?"Hello Roza 🤍 I saw one of your invitations and I'd like one like it":"أهلًا رُوزا 🤍 شفت دعوة من تصميمكم وعايز أعمل دعوة زيها");
     var f=document.createElement("div");f.id="farhetnaMw";f.setAttribute("dir",en?"ltr":"rtl");
     f.innerHTML='<style>#farhetnaMw{position:relative;z-index:1;clear:both;padding:26px 16px calc(34px + env(safe-area-inset-bottom));text-align:center;font-family:inherit}'+
       '#farhetnaMw .c{display:inline-block;padding:14px 18px 12px;border-radius:22px;background:rgba(255,251,245,.9);color:#4a1f29;box-shadow:0 10px 26px -14px rgba(40,10,15,.55),inset 0 0 0 1px rgba(199,154,75,.45);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}'+
@@ -234,7 +234,7 @@ if(mode){document.addEventListener("DOMContentLoaded",function(){
       '#farhetnaMw .w{display:flex;align-items:center;justify-content:center;gap:5px;margin-top:8px;font-size:12.5px;opacity:.8}'+
       '#farhetnaMw svg{width:15px;height:15px}</style>'+
       '<div class="c"><p>'+(en?"Loved this invitation?":"عجبتك الدعوة؟")+'</p>'+
-      '<a class="b" href="https://farhetnainvite.com/?utm_source=invite&amp;utm_medium=footer&amp;utm_campaign='+encodeURIComponent(key)+'" target="_blank" rel="noopener">'+(en?"Make yours with <b>Lamsa design</b> ✨":"اعمل دعوتك مع <b>Lamsa design</b> ✨")+'</a>'+
+      '<a class="b" href="/?utm_source=invite&amp;utm_medium=footer&amp;utm_campaign='+encodeURIComponent(key)+'" target="_blank" rel="noopener">'+(en?"Make yours with <b>Roza</b> ✨":"اعمل دعوتك مع <b>رُوزا</b> ✨")+'</a>'+
       '<a class="w" href="'+wa+'" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#25a35a" d="M12 2.2A9.8 9.8 0 0 0 3.6 17l-1.3 4.8 4.9-1.3A9.8 9.8 0 1 0 12 2.2zm5.6 13.9c-.2.7-1.4 1.3-2 1.3-.5.1-1.2.1-1.9-.1a14 14 0 0 1-1.7-.6 13.5 13.5 0 0 1-5.2-4.6c-.4-.5-1.1-1.6-1.1-3s.8-2.2 1-2.5c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.1.1.7-.1 1.4z"/></svg>'+(en?"Chat with us on WhatsApp":"كلّمنا واتساب")+'</a></div>';
     return f}
   /* put it at the end of whatever actually scrolls (some designs scroll inside a box, not the page) */
@@ -245,10 +245,10 @@ if(mode){document.addEventListener("DOMContentLoaded",function(){
       if(!/(auto|scroll)/.test(cs.overflowY))return;if(n.scrollHeight<=n.clientHeight+40||n.clientHeight<vh*.5)return;
       var a=n.clientWidth*n.clientHeight;if(a>bestA){bestA=a;best=n}});
     return best||document.body}
-  /* designs that already end with «صمّمي دعوتك مع Lamsa design» keep their own line; we only add the WhatsApp link under it */
+  /* designs that already end with «صمّمي دعوتك مع رُوزا» keep their own line; we only add the WhatsApp link under it */
   function waOnly(link){var en=(document.documentElement.lang||"").slice(0,2)==="en";
     var w=document.createElement("a");w.id="farhetnaMw";w.target="_blank";w.rel="noopener";
-    w.href="https://wa.me/201060692738?text="+encodeURIComponent(en?"Hello Lamsa design 🤍 I saw one of your invitations and I'd like one like it":"أهلًا Lamsa design 🤍 شفت دعوة من تصميمكم وعايز أعمل دعوة زيها");
+    w.href="https://wa.me/201060692738?text="+encodeURIComponent(en?"Hello Roza 🤍 I saw one of your invitations and I'd like one like it":"أهلًا رُوزا 🤍 شفت دعوة من تصميمكم وعايز أعمل دعوة زيها");
     w.style.cssText="display:block;width:max-content;margin:8px auto 0;font-size:.85em;opacity:.8;color:inherit;text-decoration:none";
     w.textContent=en?"💬 Chat with us on WhatsApp":"💬 كلّمنا واتساب";
     try{var u=new URL(link.href);u.searchParams.set("utm_source","invite");u.searchParams.set("utm_medium","footer");u.searchParams.set("utm_campaign",key);link.href=u.toString()}catch(e){}
