@@ -234,7 +234,7 @@ if(mode){document.addEventListener("DOMContentLoaded",function(){
       '#farhetnaMw .w{display:flex;align-items:center;justify-content:center;gap:5px;margin-top:8px;font-size:12.5px;opacity:.8}'+
       '#farhetnaMw svg{width:15px;height:15px}</style>'+
       '<div class="c"><p>'+(en?"Loved this invitation?":"عجبتك الدعوة؟")+'</p>'+
-      '<a class="b" href="https://farhetnainvite.com/?utm_source=invite&amp;utm_medium=footer&amp;utm_campaign='+encodeURIComponent(key)+'" target="_blank" rel="noopener">'+(en?"Make yours with <b>رُوزا</b> ✨":"اعمل دعوتك مع <b>رُوزا</b> ✨")+'</a>'+
+      '<a class="b" href="https://farhetnainvite.com/?utm_source=invite&amp;utm_medium=footer&amp;utm_campaign='+encodeURIComponent(key)+'" target="_blank" rel="noopener">'+(en?"Make yours with <b>Roza</b> ✨":"اعمل دعوتك مع <b>رُوزا</b> ✨")+'</a>'+
       '<a class="w" href="'+wa+'" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#25a35a" d="M12 2.2A9.8 9.8 0 0 0 3.6 17l-1.3 4.8 4.9-1.3A9.8 9.8 0 1 0 12 2.2zm5.6 13.9c-.2.7-1.4 1.3-2 1.3-.5.1-1.2.1-1.9-.1a14 14 0 0 1-1.7-.6 13.5 13.5 0 0 1-5.2-4.6c-.4-.5-1.1-1.6-1.1-3s.8-2.2 1-2.5c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.1.1.7-.1 1.4z"/></svg>'+(en?"Chat with us on WhatsApp":"كلّمنا واتساب")+'</a></div>';
     return f}
   /* put it at the end of whatever actually scrolls (some designs scroll inside a box, not the page) */

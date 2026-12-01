@@ -16,7 +16,7 @@ var EN={"سنة":"","سنتين":"","سنين":"","صباحًا":"AM","مساء�
 "👗 اللبس:":"👗 Dress code:","🎁 الهدايا:":"🎁 Gifts:","تأكيد الحضور":"RSVP","هتيجوا؟":"Will you come?","الاسم":"Name","اكتب اسمك":"Your name",
 "أكيد جاي 🎉":"I'll be there 🎉","مش هقدر 😔":"Can't make it 😔","عدد الحضور (معاك)":"Number of guests (with you)","رسالة لـ":"A message for ","(اختياري)":"(optional)",
 "كل سنة وانت طيب 🎂":"Happy birthday! 🎂","ابعت الرد":"Send reply","ابعته كمان على واتساب":"Also send it on WhatsApp","تعديل الرد":"Edit reply",
-"دعوة من":"An invitation by","رُوزا":"رُوزا","مستنيينك 🎉":"See you there 🎉","هتوحشنا 🤍":"We'll miss you 🤍",
+"دعوة من":"An invitation by","رُوزا":"Roza","مستنيينك 🎉":"See you there 🎉","هتوحشنا 🤍":"We'll miss you 🤍",
 "شكرًا إنك عرّفتنا. تقدر تعدّل ردك في أي وقت.":"Thanks for letting us know. You can edit your reply any time.",
 "ردك وصل قبل كده. تقدر تعدّله في أي وقت.":"Your reply was already received. You can edit it any time.","اكتب اسمك من فضلك":"Please enter your name",
 "ده عرض معاينة، فالرد مش بيتسجل.":"This is a preview, so replies aren't saved.","دي دعوة تجريبية، فالرد مش بيتسجل. في الدعوة الحقيقية بيوصل لأصحاب الحفلة.":"This is a demo invitation, so replies aren't saved. On a real invitation they reach the hosts.",
