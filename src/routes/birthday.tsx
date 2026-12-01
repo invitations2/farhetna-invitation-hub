@@ -87,7 +87,7 @@ function Index() {
           <div className="cta items-center flex flex-col gap-[10px]"><a className="btn p items-center bg-none [background-position:0%_0%] [background-size:auto_auto] [background-repeat:repeat] [background-origin:padding-box] [background-clip:border-box] [background-attachment:scroll] bg-(--pink) rounded-[99px] [box-shadow:rgba(224,96,126,0.9)_0px_14px_28px_-14px] text-white inline-flex text-[17px] font-bold gap-[8px] h-[54px] justify-center min-w-[260px] no-underline" href="/studio.html#bd">ابدئي دعوتك دلوقتي</a><a className="btn g items-center bg-none [background-position:0%_0%] [background-size:auto_auto] [background-repeat:repeat] [background-origin:padding-box] [background-clip:border-box] [background-attachment:scroll] bg-white rounded-[99px] [box-shadow:inset_0_0_0_1.5px_var(--line)] text-(--ink) inline-flex text-[17px] font-bold gap-[8px] h-[54px] justify-center min-w-[260px] no-underline" href="https://wa.me/201060692738?text=%D8%A3%D9%87%D9%84%D9%8B%D8%A7%20%D9%81%D8%B1%D8%AD%D8%AA%D9%86%D8%A7%20%F0%9F%8E%82%20%D8%B9%D9%86%D8%AF%D9%8A%20%D8%B3%D8%A4%D8%A7%D9%84%20%D8%B9%D9%86%20%D8%AF%D8%B9%D9%88%D8%A9%20%D8%B9%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%8A%D9%84%D8%A7%D8%AF" rel="noopener" target="_blank">💬 واتساب</a></div>
         </section>
       </main>
-      <footer className="text-(--sub) text-[13px] text-center">© رُوزا · <a className="text-(--olive) font-semibold no-underline" href="/">farhetnainvite.com</a></footer>
+      <footer className="text-(--sub) text-[13px] text-center">© رُوزا · <a className="text-(--olive) font-semibold no-underline" href="/">الصفحة الرئيسية</a></footer>
     </>
   );
 }
