@@ -82,9 +82,9 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Lamsa design | دعوات زفاف رقمية" },
+      { title: "رُوزا | دعوات زفاف رقمية" },
       { name: "description", content: "دعوات زفاف رقمية فاخرة بتصميمات تفاعلية." },
-      { property: "og:title", content: "Lamsa design | دعوات زفاف رقمية" },
+      { property: "og:title", content: "رُوزا | دعوات زفاف رقمية" },
       { property: "og:description", content: "دعوات زفاف رقمية فاخرة بتصميمات تفاعلية." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },

@@ -2,7 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import capturedCSS from "../styles/pages/birthday.css?raw";
 
 export const Route = createFileRoute("/birthday")({
-  head: () => ({ meta: [{ title: "دعوات أعياد الميلاد · Lamsa design" }, { name: "description", content: "دعوة عيد ميلاد تفاعلية بلينك واحد: بتتفتح بهدية أو شمعة، وفيها عدّ تنازلي وخريطة وتأكيد حضور. صمميها بنفسك وشوفيها قبل ما تدفعي." }, { property: "og:title", content: "دعوات أعياد الميلاد من Lamsa design 🎂" }, { property: "og:description", content: "دعوة تفاعلية بلينك واحد لكل الضيوف، بتتفتح بهدية أو شمعة." }, { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary_large_image" }] }),
+  head: () => ({ meta: [{ title: "دعوات أعياد الميلاد · رُوزا" }, { name: "description", content: "دعوة عيد ميلاد تفاعلية بلينك واحد: بتتفتح بهدية أو شمعة، وفيها عدّ تنازلي وخريطة وتأكيد حضور. صمميها بنفسك وشوفيها قبل ما تدفعي." }, { property: "og:title", content: "دعوات أعياد الميلاد من رُوزا 🎂" }, { property: "og:description", content: "دعوة تفاعلية بلينك واحد لكل الضيوف، بتتفتح بهدية أو شمعة." }, { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary_large_image" }] }),
   staticData: { importedDocument: { html: { "dir": "rtl", "lang": "ar" }, body: {  } } },
   component: Index,
 });
@@ -12,7 +12,7 @@ function Index() {
     <>
       <style>{capturedCSS}</style>
       <header className="top items-center flex justify-between max-w-[980px]">
-        <a className="logo text-(--olive) text-[30px] font-bold leading-none no-underline" href="/">Lamsa design</a>
+        <a className="logo text-(--olive) text-[30px] font-bold leading-none no-underline" href="/">رُوزا</a>
         <span className="tr items-center flex gap-[8px]">
           <button className="lng bg-none [background-position:0%_0%] [background-size:auto_auto] [background-repeat:repeat] [background-origin:padding-box] [background-clip:border-box] [background-attachment:scroll] bg-white rounded-[99px] [box-shadow:rgba(109,55,66,0.3)_0px_0px_0px_1.5px_inset] text-(--olive) cursor-pointer h-[34px] tracking-[0.04em] w-[38px] [border:0px]" type="button" aria-label="Switch to English" lang="en">EN</button>
           <a className="back rounded-[99px] [box-shadow:rgba(109,55,66,0.3)_0px_0px_0px_1.5px_inset] text-(--olive) text-[14px] no-underline" href="/">› كل الخدمات</a>
@@ -87,7 +87,7 @@ function Index() {
           <div className="cta items-center flex flex-col gap-[10px]"><a className="btn p items-center bg-none [background-position:0%_0%] [background-size:auto_auto] [background-repeat:repeat] [background-origin:padding-box] [background-clip:border-box] [background-attachment:scroll] bg-(--pink) rounded-[99px] [box-shadow:rgba(224,96,126,0.9)_0px_14px_28px_-14px] text-white inline-flex text-[17px] font-bold gap-[8px] h-[54px] justify-center min-w-[260px] no-underline" href="/studio.html#bd">ابدئي دعوتك دلوقتي</a><a className="btn g items-center bg-none [background-position:0%_0%] [background-size:auto_auto] [background-repeat:repeat] [background-origin:padding-box] [background-clip:border-box] [background-attachment:scroll] bg-white rounded-[99px] [box-shadow:inset_0_0_0_1.5px_var(--line)] text-(--ink) inline-flex text-[17px] font-bold gap-[8px] h-[54px] justify-center min-w-[260px] no-underline" href="https://wa.me/201060692738?text=%D8%A3%D9%87%D9%84%D9%8B%D8%A7%20%D9%81%D8%B1%D8%AD%D8%AA%D9%86%D8%A7%20%F0%9F%8E%82%20%D8%B9%D9%86%D8%AF%D9%8A%20%D8%B3%D8%A4%D8%A7%D9%84%20%D8%B9%D9%86%20%D8%AF%D8%B9%D9%88%D8%A9%20%D8%B9%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D9%8A%D9%84%D8%A7%D8%AF" rel="noopener" target="_blank">💬 واتساب</a></div>
         </section>
       </main>
-      <footer className="text-(--sub) text-[13px] text-center">© Lamsa design · <a className="text-(--olive) font-semibold no-underline" href="/">farhetnainvite.com</a></footer>
+      <footer className="text-(--sub) text-[13px] text-center">© رُوزا · <a className="text-(--olive) font-semibold no-underline" href="/">farhetnainvite.com</a></footer>
     </>
   );
 }
@@ -95,7 +95,7 @@ function Index() {
 function ImportedSectionBirthdayInvitations() {
   return (
     <section className="hero text-center">
-      <div className="k bg-none [background-position:0%_0%] [background-size:auto_auto] [background-repeat:repeat] [background-origin:padding-box] [background-clip:border-box] [background-attachment:scroll] bg-white rounded-[99px] [box-shadow:rgba(120,60,90,0.6)_0px_6px_18px_-12px] text-(--pink) inline-block text-[13px] tracking-[0.06em]">🎂 جديد في Lamsa design</div>
+      <div className="k bg-none [background-position:0%_0%] [background-size:auto_auto] [background-repeat:repeat] [background-origin:padding-box] [background-clip:border-box] [background-attachment:scroll] bg-white rounded-[99px] [box-shadow:rgba(120,60,90,0.6)_0px_6px_18px_-12px] text-(--pink) inline-block text-[13px] tracking-[0.06em]">🎂 جديد في رُوزا</div>
       <h1 className="text-(--ink) text-[clamp(40px,11vw,64px)] leading-[1.2]">
         <b className="t-ar [font-weight:inherit]">دعوات <span className="text-(--pink)">أعياد الميلاد</span></b>
         <b className="t-en hidden [font-weight:inherit]">Birthday <span className="text-(--pink)">Invitations</span></b>

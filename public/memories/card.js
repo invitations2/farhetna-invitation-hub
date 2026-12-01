@@ -36,7 +36,7 @@ async function drawThemed(canvas,o,t){
   c.fillStyle=L.subColor;c.font='600 58px "Noto Naskh Arabic",serif';c.shadowColor="rgba(255,255,255,.9)";c.shadowBlur=12;
   const CB=W*(L.cxB||L.cx||.5);c.fillText("صوّروا فرحتنا وشاركونا صوركم 📸",CB,H*L.sub);
   c.font='500 44px "Noto Naskh Arabic",serif';c.fillText("امسحوا الكود بكاميرا الموبايل",CB,H*L.scan);
-  if(L.foot){c.font='500 40px "Noto Naskh Arabic",serif';const d=fmtDate(o.date);c.fillText((d?d+"  ·  ":"")+"ألبوم ذكريات Lamsa design",CX,H*L.foot)}
+  if(L.foot){c.font='500 40px "Noto Naskh Arabic",serif';const d=fmtDate(o.date);c.fillText((d?d+"  ·  ":"")+"ألبوم ذكريات رُوزا",CX,H*L.foot)}
   c.shadowBlur=0;return canvas}
 async function draw(canvas,o){
   const TH=window.FMThemes;if(TH&&o.theme&&TH.all[o.theme]){const t=TH.get(o.theme);try{return await drawThemed(canvas,o,t)}catch(e){o=Object.assign({},o,{style:"ivory"})}}
@@ -65,7 +65,7 @@ async function draw(canvas,o){
   c.font='500 44px "Noto Naskh Arabic",serif';c.fillText(o.line2||"🔒 الصور بتوصل للعروسين بس",W/2,by+box+205);
   // footer
   c.fillStyle=s.sub;c.font='500 46px "Noto Naskh Arabic",serif';const d=fmtDate(o.date);
-  c.fillText((d?d+"  ·  ":"")+(o.foot||"ألبوم ذكريات Lamsa design"),W/2,H-170);
+  c.fillText((d?d+"  ·  ":"")+(o.foot||"ألبوم ذكريات رُوزا"),W/2,H-170);
   c.fillStyle=s.mute;c.font='500 34px "Cormorant Garamond",serif';c.direction="ltr";c.fillText("farhetnainvite.com",W/2,H-118);c.direction="rtl";
   return canvas;
 }
