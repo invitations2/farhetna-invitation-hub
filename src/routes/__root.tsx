@@ -128,8 +128,30 @@ function RootShell({ children }: { children: ReactNode }) {
   );
 }
 
+type SiteLang = { get: () => string; set: (lang: string) => void };
+
+// The site-wide Arabic/English switch is the source site's own public/i18n.js. It rewrites
+// text in the page, so it is loaded only after hydration and re-applied on every navigation.
+function useSiteLanguage(pathname: string) {
+  useEffect(() => {
+    const w = window as unknown as { FarhetnaLang?: SiteLang };
+    if (w.FarhetnaLang) {
+      w.FarhetnaLang.set(w.FarhetnaLang.get());
+      return;
+    }
+    if (document.querySelector("script[data-site-i18n]")) return;
+    const script = document.createElement("script");
+    script.src = "/i18n.js";
+    script.async = true;
+    script.dataset["siteI18n"] = "1";
+    document.body.appendChild(script);
+  }, [pathname]);
+}
+
 function RootComponent() {
   const { queryClient } = Route.useRouteContext();
+  const pathname = useImportedMatches({ select: (matches) => matches.at(-1)?.pathname ?? "/" });
+  useSiteLanguage(pathname);
 
   return (
     <QueryClientProvider client={queryClient}>
