@@ -1,3 +1,4 @@
+import { useSiteLanguage } from "@/hooks/use-site-language";
 import { createFileRoute } from "@tanstack/react-router";
 import capturedCSS from "../styles/pages/sebou.css?raw";
 
@@ -8,13 +9,14 @@ export const Route = createFileRoute("/sebou")({
 });
 
 function Index() {
+  useSiteLanguage();
   return (
     <>
       <style>{capturedCSS}</style>
       <header className="top items-center flex justify-between max-w-[980px]">
         <a className="logo text-(--olive) text-[30px] font-bold leading-none no-underline" href="/">رُوزا</a>
         <span className="tr items-center flex gap-[8px]">
-          <button className="lng bg-none [background-position:0%_0%] [background-size:auto_auto] [background-repeat:repeat] [background-origin:padding-box] [background-clip:border-box] [background-attachment:scroll] bg-white rounded-[99px] [box-shadow:rgba(109,55,66,0.3)_0px_0px_0px_1.5px_inset] text-(--olive) cursor-pointer h-[34px] tracking-[0.04em] w-[38px] [border:0px]" type="button" aria-label="Switch to English" lang="en">EN</button>
+          <button className="lng bg-none [background-position:0%_0%] [background-size:auto_auto] [background-repeat:repeat] [background-origin:padding-box] [background-clip:border-box] [background-attachment:scroll] bg-white rounded-[99px] [box-shadow:rgba(109,55,66,0.3)_0px_0px_0px_1.5px_inset] text-(--olive) cursor-pointer h-[34px] tracking-[0.04em] w-[38px] [border:0px]" type="button" data-lang-btn="" aria-label="Switch to English" lang="en">EN</button>
           <a className="back rounded-[99px] [box-shadow:rgba(109,55,66,0.3)_0px_0px_0px_1.5px_inset] text-(--olive) text-[14px] no-underline" href="/">› كل الخدمات</a>
         </span>
       </header>
