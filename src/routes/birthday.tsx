@@ -1,3 +1,4 @@
+import { useSiteLanguage } from "@/hooks/use-site-language";
 import { createFileRoute } from "@tanstack/react-router";
 import capturedCSS from "../styles/pages/birthday.css?raw";
 
@@ -8,6 +9,7 @@ export const Route = createFileRoute("/birthday")({
 });
 
 function Index() {
+  useSiteLanguage();
   return (
     <>
       <style>{capturedCSS}</style>

@@ -1,3 +1,4 @@
+import { useSiteLanguage } from "@/hooks/use-site-language";
 import type { CSSProperties } from "react";
 import { useEffect, useRef, useState } from "react";
 import type { MouseEvent as ReactMouseEvent } from "react";
@@ -11,6 +12,7 @@ export const Route = createFileRoute("/")({
 });
 
 function Index() {
+  useSiteLanguage();
   const [menuOpen, setMenuOpen] = useState(false);
   const [videoOpen, setVideoOpen] = useState(false);
   const [barOn, setBarOn] = useState(false);

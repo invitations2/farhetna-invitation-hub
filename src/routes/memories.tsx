@@ -1,3 +1,4 @@
+import { useSiteLanguage } from "@/hooks/use-site-language";
 import { useState } from "react";
 import type { CSSProperties } from "react";
 import { createFileRoute } from "@tanstack/react-router";
@@ -15,6 +16,7 @@ const ON_TAB = "on bg-none [background-position:0%_0%] [background-size:auto_aut
 const OFF_TAB = "bg-none [background-position:0%_0%] [background-size:auto_auto] [background-repeat:repeat] [background-origin:padding-box] [background-clip:border-box] [background-attachment:scroll] bg-[#f4eee3] rounded-[30px] text-(--sage2) cursor-pointer text-[14px]! whitespace-nowrap [border:0px] [font:inherit]";
 
 function Index() {
+  useSiteLanguage();
   return (
     <>
       <style>{capturedCSS}</style>
