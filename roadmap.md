@@ -8,4 +8,5 @@
 - [ ] Old address farhetnainvite.com still shows in the designer's link field, the album QR card and some share-image tags; replace once the user's own address is known.
 - [ ] Confirm the mirrored pages (`/studio.html`, `/<design>/index.html`) are served after publishing (only checked in preview).
 - [ ] The couple's own gift field in the designer still says InstaPay (it is the couple's account, not the shop's); change only if the user asks.
-- [ ] User wants the site's data on her own Supabase account instead of Lovable Cloud; the orders system waits until she connects it in Settings → General → External Supabase (Cloud holds no tables, users or files).
+- [x] The user's own Supabase project is connected.
+- [ ] Owner page to follow orders, see payment receipts and activate invitations (sign-in: rehabyasser009@gmail.com).
