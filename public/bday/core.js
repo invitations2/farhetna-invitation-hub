@@ -28,7 +28,7 @@ var EN={"سنة":"","سنتين":"","سنين":"","صباحًا":"AM","مساء�
 "أهلًا بيكي":"Welcome, little one","أهلًا بيك":"Welcome, little one","المسوا البرواز 🎀":"Tap the frame 🎀","المسوا البرواز 💙":"Tap the frame 💙","تجربة":"Demo","افتحوا الختم 👣":"Open the seal 👣"};
 function T(a){return LANG==="en"&&Object.prototype.hasOwnProperty.call(EN,a)?EN[a]:a}
 function N(s){return LANG==="en"?String(s):ar(s)}
-var SB={url:"https://fjoyqftndulavcjcxaya.supabase.co",key:"sb_publishable_RaxsucJi-Mlswbr0ZCQSKw_GAq79mui"};
+var SB={url:"https://omstbitkttkcwnaaotgc.supabase.co",key:"sb_publishable_TcePzXV7JKvbiFSvv4zQnw_F0DFKvAG"};
 
 function ageWord(n){n=+n;if(!n)return"";if(LANG==="en")return n===1?"year old":"years old";if(n===1)return"سنة";if(n===2)return"سنتين";if(n>=3&&n<=10)return"سنين";return"سنة"}
 function icon(txt,i){var R=[[/استقبال|وصول|welcome/i,"👋"],[/تورت|كيك|cake|شمع/i,"🎂"],[/هدايا|هدية|gift/i,"🎁"],[/عشا|غدا|أكل|بوفيه|dinner|food/i,"🍽️"],[/لعب|ألعاب|games/i,"🎠"],[/رقص|دي جي|dj|party|حفلة/i,"🪩"],[/صور|تصوير|photo/i,"📸"],[/ساحر|عروض|show/i,"🎩"],[/هون|غربال|دق/i,"🥁"],[/شمع|شموع|صينية/i,"🕯️"],[/حلويات|ملبس|بونبون|شنط/i,"🍬"]];

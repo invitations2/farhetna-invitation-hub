@@ -14,6 +14,72 @@ export type Database = {
   }
   public: {
     Tables: {
+      guest_photos: {
+        Row: {
+          created_at: string
+          id: string
+          name: string | null
+          path: string
+          slug: string
+        }
+        ComputedFields: never
+        Insert: {
+          created_at?: string
+          id?: string
+          name?: string | null
+          path: string
+          slug: string
+        }
+        Update: {
+          created_at?: string
+          id?: string
+          name?: string | null
+          path?: string
+          slug?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "guest_photos_slug_fkey"
+            columns: ["slug"]
+            isOneToOne: false
+            referencedRelation: "invites"
+            referencedColumns: ["slug"]
+          },
+        ]
+      }
+      guest_voices: {
+        Row: {
+          created_at: string
+          id: string
+          name: string | null
+          path: string
+          slug: string
+        }
+        ComputedFields: never
+        Insert: {
+          created_at?: string
+          id?: string
+          name?: string | null
+          path: string
+          slug: string
+        }
+        Update: {
+          created_at?: string
+          id?: string
+          name?: string | null
+          path?: string
+          slug?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "guest_voices_slug_fkey"
+            columns: ["slug"]
+            isOneToOne: false
+            referencedRelation: "invites"
+            referencedColumns: ["slug"]
+          },
+        ]
+      }
       invitations: {
         Row: {
           audio_url: string | null
@@ -84,6 +150,149 @@ export type Database = {
         }
         Relationships: []
       }
+      invite_codes: {
+        Row: {
+          code: string
+          created_at: string
+          note: string | null
+        }
+        ComputedFields: never
+        Insert: {
+          code: string
+          created_at?: string
+          note?: string | null
+        }
+        Update: {
+          code?: string
+          created_at?: string
+          note?: string | null
+        }
+        Relationships: []
+      }
+      invite_orders: {
+        Row: {
+          code: string
+          created_at: string
+          id: number
+          ip: string | null
+          name: string | null
+          phone: string
+          price: string | null
+          receipt: string
+          slug: string
+          status: string
+          user_id: string | null
+        }
+        ComputedFields: never
+        Insert: {
+          code: string
+          created_at?: string
+          id?: number
+          ip?: string | null
+          name?: string | null
+          phone: string
+          price?: string | null
+          receipt: string
+          slug: string
+          status?: string
+          user_id?: string | null
+        }
+        Update: {
+          code?: string
+          created_at?: string
+          id?: number
+          ip?: string | null
+          name?: string | null
+          phone?: string
+          price?: string | null
+          receipt?: string
+          slug?: string
+          status?: string
+          user_id?: string | null
+        }
+        Relationships: [
+          {
+            foreignKeyName: "invite_orders_slug_fkey"
+            columns: ["slug"]
+            isOneToOne: false
+            referencedRelation: "invites"
+            referencedColumns: ["slug"]
+          },
+        ]
+      }
+      invite_rsvps: {
+        Row: {
+          attending: boolean
+          created_at: string
+          device: string | null
+          guests: number
+          id: string
+          name: string
+          note: string | null
+          slug: string
+        }
+        ComputedFields: never
+        Insert: {
+          attending: boolean
+          created_at?: string
+          device?: string | null
+          guests?: number
+          id?: string
+          name: string
+          note?: string | null
+          slug: string
+        }
+        Update: {
+          attending?: boolean
+          created_at?: string
+          device?: string | null
+          guests?: number
+          id?: string
+          name?: string
+          note?: string | null
+          slug?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "invite_rsvps_slug_fkey"
+            columns: ["slug"]
+            isOneToOne: false
+            referencedRelation: "invites"
+            referencedColumns: ["slug"]
+          },
+        ]
+      }
+      invites: {
+        Row: {
+          code: string
+          created_at: string
+          data: NonNullable<Json>
+          slug: string
+          status: string
+          updated_at: string
+          user_id: string | null
+        }
+        ComputedFields: never
+        Insert: {
+          code: string
+          created_at?: string
+          data: NonNullable<Json>
+          slug: string
+          status?: string
+          updated_at?: string
+          user_id?: string | null
+        }
+        Update: {
+          code?: string
+          created_at?: string
+          data?: NonNullable<Json>
+          slug?: string
+          status?: string
+          updated_at?: string
+          user_id?: string | null
+        }
+        Relationships: []
+      }
       rsvp_responses: {
         Row: {
           created_at: string | null
@@ -115,15 +324,135 @@ export type Database = {
         }
         Relationships: []
       }
+      user_roles: {
+        Row: {
+          id: string
+          role: Database["public"]["Enums"]["app_role"]
+          user_id: string
+        }
+        ComputedFields: never
+        Insert: {
+          id?: string
+          role: Database["public"]["Enums"]["app_role"]
+          user_id: string
+        }
+        Update: {
+          id?: string
+          role?: Database["public"]["Enums"]["app_role"]
+          user_id?: string
+        }
+        Relationships: []
+      }
     }
     Views: {
       [_ in never]: never
     }
     Functions: {
-      [_ in never]: never
+      add_guest_photo: {
+        Args: { p_name: string; p_path: string; p_slug: string }
+        Returns: undefined
+      }
+      add_guest_voice: {
+        Args: { p_name: string; p_path: string; p_slug: string }
+        Returns: undefined
+      }
+      add_rsvp: {
+        Args: {
+          p_attending: boolean
+          p_device?: string
+          p_guests?: number
+          p_name: string
+          p_note?: string
+          p_slug: string
+        }
+        Returns: undefined
+      }
+      admin_new_code: { Args: { p_note?: string }; Returns: string }
+      admin_set_invite: {
+        Args: { p_slug: string; p_status: string }
+        Returns: undefined
+      }
+      admin_set_order: {
+        Args: { p_id: number; p_status: string }
+        Returns: undefined
+      }
+      check_code: { Args: { p_code: string; p_slug: string }; Returns: string }
+      create_order: {
+        Args: {
+          p_data: Json
+          p_name?: string
+          p_phone: string
+          p_price: string
+          p_receipt: string
+          p_slug: string
+        }
+        Returns: Json
+      }
+      get_invite: { Args: { p_slug: string }; Returns: Json }
+      guest_photos_by_code: {
+        Args: { p_code: string }
+        Returns: {
+          created_at: string
+          name: string
+          path: string
+        }[]
+      }
+      has_role: {
+        Args: {
+          _role: Database["public"]["Enums"]["app_role"]
+          _user_id: string
+        }
+        Returns: boolean
+      }
+      load_by_code: { Args: { p_code: string }; Returns: Json }
+      my_guest_photos: {
+        Args: { p_slug: string }
+        Returns: {
+          created_at: string
+          name: string
+          path: string
+        }[]
+      }
+      my_invites: {
+        Args: Record<PropertyKey, never>
+        Returns: {
+          bride: string
+          code: string
+          created_at: string
+          groom: string
+          slug: string
+          status: string
+          tpl: string
+        }[]
+      }
+      roza_client_ip: { Args: Record<PropertyKey, never>; Returns: string }
+      roza_new_code: { Args: Record<PropertyKey, never>; Returns: string }
+      roza_slug_ok: { Args: { p: string }; Returns: boolean }
+      rsvps_by_code: {
+        Args: { p_code: string }
+        Returns: {
+          attending: boolean
+          created_at: string
+          guests: number
+          name: string
+          note: string
+        }[]
+      }
+      save_invite: {
+        Args: { p_code: string; p_data: Json; p_slug: string }
+        Returns: string
+      }
+      voices_by_code: {
+        Args: { p_code: string }
+        Returns: {
+          created_at: string
+          name: string
+          path: string
+        }[]
+      }
     }
     Enums: {
-      [_ in never]: never
+      app_role: "admin" | "user"
     }
     CompositeTypes: {
       [_ in never]: never
@@ -250,6 +579,8 @@ export type CompositeTypes<
 
 export const Constants = {
   public: {
-    Enums: {},
+    Enums: {
+      app_role: ["admin", "user"],
+    },
   },
 } as const
