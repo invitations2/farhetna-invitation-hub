@@ -14,7 +14,107 @@ export type Database = {
   }
   public: {
     Tables: {
-      [_ in never]: never
+      invitations: {
+        Row: {
+          audio_url: string | null
+          bride: string
+          created_at: string | null
+          customer_phone: string | null
+          edit_code: string
+          event_date: string
+          event_time: string
+          event_type: string
+          greeting: string | null
+          groom: string
+          id: string
+          is_active: boolean | null
+          map_url: string | null
+          price: number
+          receipt_url: string | null
+          slug: string
+          template_id: string
+          tier: string
+          track: string | null
+          venue: string
+        }
+        ComputedFields: never
+        Insert: {
+          audio_url?: string | null
+          bride: string
+          created_at?: string | null
+          customer_phone?: string | null
+          edit_code: string
+          event_date: string
+          event_time: string
+          event_type: string
+          greeting?: string | null
+          groom: string
+          id?: string
+          is_active?: boolean | null
+          map_url?: string | null
+          price: number
+          receipt_url?: string | null
+          slug: string
+          template_id: string
+          tier: string
+          track?: string | null
+          venue: string
+        }
+        Update: {
+          audio_url?: string | null
+          bride?: string
+          created_at?: string | null
+          customer_phone?: string | null
+          edit_code?: string
+          event_date?: string
+          event_time?: string
+          event_type?: string
+          greeting?: string | null
+          groom?: string
+          id?: string
+          is_active?: boolean | null
+          map_url?: string | null
+          price?: number
+          receipt_url?: string | null
+          slug?: string
+          template_id?: string
+          tier?: string
+          track?: string | null
+          venue?: string
+        }
+        Relationships: []
+      }
+      rsvp_responses: {
+        Row: {
+          created_at: string | null
+          guest_name: string
+          guests_count: number | null
+          id: string
+          invitation_slug: string
+          note: string | null
+          status: string
+        }
+        ComputedFields: never
+        Insert: {
+          created_at?: string | null
+          guest_name: string
+          guests_count?: number | null
+          id?: string
+          invitation_slug: string
+          note?: string | null
+          status: string
+        }
+        Update: {
+          created_at?: string | null
+          guest_name?: string
+          guests_count?: number | null
+          id?: string
+          invitation_slug?: string
+          note?: string | null
+          status?: string
+        }
+        Relationships: []
+      }
     }
     Views: {
       [_ in never]: never
