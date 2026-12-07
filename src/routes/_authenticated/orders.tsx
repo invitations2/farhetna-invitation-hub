@@ -1,5 +1,5 @@
 import { useMutation, useQueryClient, useSuspenseQuery } from "@tanstack/react-query";
-import { createFileRoute, useNavigate, useRouter, type ErrorComponentProps } from "@tanstack/react-router";
+import { createFileRoute, Link, useNavigate, useRouter, type ErrorComponentProps } from "@tanstack/react-router";
 import { useState } from "react";
 
 import { supabase } from "@/integrations/supabase/client";
@@ -114,6 +114,9 @@ function OrdersPage() {
   const header = (
     <header className="flex items-center justify-between gap-3">
       <h1 className="text-2xl font-bold">طلبات رُوزا</h1>
+      <Link to="/albums" className="ms-auto rounded-md border border-border px-3 py-1.5 text-sm">
+        طلبات الألبومات
+      </Link>
       <button type="button" onClick={() => void signOut()} className="rounded-md border border-border px-3 py-1.5 text-sm">
         خروج
       </button>
