@@ -293,6 +293,127 @@ export type Database = {
         }
         Relationships: []
       }
+      memories_albums: {
+        Row: {
+          bride: string
+          bride_en: string | null
+          code: string
+          created_at: string
+          event_date: string
+          groom: string
+          groom_en: string | null
+          id: string
+          ip: string | null
+          name: string | null
+          order_no: number
+          phone: string
+          quota_bytes: number
+          receipt: string
+          slug: string
+          src: Json | null
+          status: string
+          style: string
+          updated_at: string
+          uploads_open: boolean
+          welcome: string | null
+        }
+        ComputedFields: never
+        Insert: {
+          bride: string
+          bride_en?: string | null
+          code: string
+          created_at?: string
+          event_date: string
+          groom: string
+          groom_en?: string | null
+          id?: string
+          ip?: string | null
+          name?: string | null
+          order_no?: never
+          phone: string
+          quota_bytes?: number
+          receipt: string
+          slug: string
+          src?: Json | null
+          status?: string
+          style?: string
+          updated_at?: string
+          uploads_open?: boolean
+          welcome?: string | null
+        }
+        Update: {
+          bride?: string
+          bride_en?: string | null
+          code?: string
+          created_at?: string
+          event_date?: string
+          groom?: string
+          groom_en?: string | null
+          id?: string
+          ip?: string | null
+          name?: string | null
+          order_no?: never
+          phone?: string
+          quota_bytes?: number
+          receipt?: string
+          slug?: string
+          src?: Json | null
+          status?: string
+          style?: string
+          updated_at?: string
+          uploads_open?: boolean
+          welcome?: string | null
+        }
+        Relationships: []
+      }
+      memories_items: {
+        Row: {
+          album_id: string
+          body: string | null
+          created_at: string
+          done: boolean
+          guest_name: string | null
+          id: string
+          ip: string | null
+          kind: string
+          path: string | null
+          size: number
+        }
+        ComputedFields: never
+        Insert: {
+          album_id: string
+          body?: string | null
+          created_at?: string
+          done?: boolean
+          guest_name?: string | null
+          id?: string
+          ip?: string | null
+          kind: string
+          path?: string | null
+          size?: number
+        }
+        Update: {
+          album_id?: string
+          body?: string | null
+          created_at?: string
+          done?: boolean
+          guest_name?: string | null
+          id?: string
+          ip?: string | null
+          kind?: string
+          path?: string | null
+          size?: number
+        }
+        Relationships: [
+          {
+            foreignKeyName: "memories_items_album_id_fkey"
+            columns: ["album_id"]
+            isOneToOne: false
+            referencedRelation: "memories_albums"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
       rsvp_responses: {
         Row: {
           created_at: string | null
@@ -368,6 +489,10 @@ export type Database = {
         Returns: undefined
       }
       admin_new_code: { Args: { p_note?: string }; Returns: string }
+      admin_set_album: {
+        Args: { p_id: string; p_status: string }
+        Returns: undefined
+      }
       admin_set_invite: {
         Args: { p_slug: string; p_status: string }
         Returns: undefined
@@ -405,6 +530,97 @@ export type Database = {
         Returns: boolean
       }
       load_by_code: { Args: { p_code: string }; Returns: Json }
+      memories_by_code: {
+        Args: { p_code: string }
+        Returns: {
+          bride: string
+          bride_en: string | null
+          code: string
+          created_at: string
+          event_date: string
+          groom: string
+          groom_en: string | null
+          id: string
+          ip: string | null
+          name: string | null
+          order_no: number
+          phone: string
+          quota_bytes: number
+          receipt: string
+          slug: string
+          src: Json | null
+          status: string
+          style: string
+          updated_at: string
+          uploads_open: boolean
+          welcome: string | null
+        }
+        SetofOptions: {
+          from: "*"
+          to: "memories_albums"
+          isOneToOne: true
+          isSetofReturn: false
+        }
+      }
+      memories_can_upload: { Args: { p_name: string }; Returns: boolean }
+      memories_claim: { Args: { p_code: string }; Returns: Json }
+      memories_create_order: {
+        Args: {
+          p_bride: string
+          p_bride_en: string
+          p_date: string
+          p_groom: string
+          p_groom_en: string
+          p_name: string
+          p_phone: string
+          p_receipt: string
+          p_src?: Json
+          p_style: string
+          p_welcome: string
+        }
+        Returns: Json
+      }
+      memories_done: { Args: { p_path: string }; Returns: undefined }
+      memories_forget: {
+        Args: { p_code: string; p_id: string }
+        Returns: string
+      }
+      memories_list: {
+        Args: { p_code: string }
+        Returns: {
+          body: string
+          created_at: string
+          guest_name: string
+          id: string
+          kind: string
+          path: string
+          size: number
+        }[]
+      }
+      memories_message: {
+        Args: { p_name: string; p_slug: string; p_text: string }
+        Returns: undefined
+      }
+      memories_public: { Args: { p_slug: string }; Returns: Json }
+      memories_reserve: {
+        Args: {
+          p_ext: string
+          p_kind: string
+          p_name?: string
+          p_size: number
+          p_slug: string
+          p_type: string
+        }
+        Returns: string
+      }
+      memories_set_open: {
+        Args: { p_code: string; p_open: boolean }
+        Returns: undefined
+      }
+      memories_set_style: {
+        Args: { p_code: string; p_style: string }
+        Returns: undefined
+      }
       my_guest_photos: {
         Args: { p_slug: string }
         Returns: {
