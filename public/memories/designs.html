@@ -83,7 +83,7 @@ TH.list.forEach(id=>{const t=TH.all[id],c=t.c,p=POS[id]||{};
       <div class="chips"><span>صفحة الضيوف</span><span>كارت QR</span><span>لوحة الألبوم</span></div>
       <div class="row"><a class="try" href="../m/index.html#demo=${id}">جربي 📱</a><a class="pick" href="order.html?t=${id}">اختاري التصميم</a></div></div>`;
   grid.appendChild(d);
-  FMCard.draw(d.querySelector("canvas"),{groom:"أحمد",bride:"مريم",date:"2026-12-18",url:"https://farhetnainvite.com/m/#demo",theme:id});
+  FMCard.draw(d.querySelector("canvas"),{groom:"أحمد",bride:"مريم",date:"2026-12-18",url:location.origin+"/m/#demo",theme:id});
   d.querySelector(".pick").addEventListener("click",()=>{try{window.fbq&&fbq("track","InitiateCheckout",{content_name:"memories-"+id})}catch(e){}});
 });
 })();

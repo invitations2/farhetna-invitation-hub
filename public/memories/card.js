@@ -66,7 +66,7 @@ async function draw(canvas,o){
   // footer
   c.fillStyle=s.sub;c.font='500 46px "Noto Naskh Arabic",serif';const d=fmtDate(o.date);
   c.fillText((d?d+"  ·  ":"")+(o.foot||"ألبوم ذكريات رُوزا"),W/2,H-170);
-  c.fillStyle=s.mute;c.font='500 34px "Cormorant Garamond",serif';c.direction="ltr";c.fillText("farhetnainvite.com",W/2,H-118);c.direction="rtl";
+  c.fillStyle=s.mute;c.font='500 34px "Cormorant Garamond",serif';c.direction="ltr";c.fillText(location.host,W/2,H-118);c.direction="rtl";
   return canvas;
 }
 window.FMCard={draw,styles:Object.keys(STY)};
